@@ -1,0 +1,98 @@
+{
+  "title": "第101种理由",
+  "subtitle": "一个关于爱的叙事游戏",
+  "qixiBadge": "七夕献礼 · 农历七月初七",
+  "intro": {
+    "badge": "七夕献礼 · 农历七月初七",
+    "heading": "在七夕这天，把 8 个来自真实人间的故事送给你。",
+    "about": [
+      "这 8 个故事，都改编自真实的人和事。它们不是英雄传奇，而是普通人用一生写下的一句话。",
+      "爱有无数种样子：半世纪的情书、没有血缘的父子、六千级石阶、“我是他的脑，他是我的脚”……我们把它们，慢慢讲给你听。"
+    ],
+    "playTips": [
+      "点击 / 轻触屏幕：推进剧情、跳过打字机、确认选项。",
+      "部分节点出现双选项，只影响情绪细节，不改变结局。",
+      "右上角菜单：继续 / 从头开始 / 音乐 / 配音 / 游戏介绍。",
+      "片尾附有每个故事的原型与延伸观看链接。"
+    ],
+    "voiceNote": [
+      "本作台词采用 AI 配音（离线语音文件）；无法播放时自动回退为浏览器语音。",
+      "可在菜单中随时开关配音。"
+    ],
+    "thanks": [
+      "谢谢每一个愿意相信爱的人。",
+      "愿你的人生里，也有一份值得讲给人听的爱。"
+    ]
+  },
+  "opening_lines": 5,
+  "chapters": [
+    {
+      "id": 1,
+      "title": "我扶你一下",
+      "mood": "sweet",
+      "scenes": 1
+    },
+    {
+      "id": 2,
+      "title": "一封写进生命的信",
+      "mood": "reunion",
+      "scenes": 1
+    },
+    {
+      "id": 3,
+      "title": "你为我洗衣，我为你养老",
+      "mood": "real",
+      "scenes": 1
+    },
+    {
+      "id": 4,
+      "title": "爱情天梯",
+      "mood": "obsession",
+      "scenes": 3
+    },
+    {
+      "id": 5,
+      "title": "你是我的眼睛",
+      "mood": "hope",
+      "scenes": 1
+    },
+    {
+      "id": 6,
+      "title": "千里之外，我来娶你",
+      "mood": "reunion",
+      "scenes": 1
+    },
+    {
+      "id": 7,
+      "title": "大山里的婚礼",
+      "mood": "complete",
+      "scenes": 1
+    },
+    {
+      "id": 8,
+      "title": "我是他的脑，他是我的脚",
+      "mood": "real",
+      "scenes": 2
+    }
+  ],
+  "bg_images": {
+    "airport": "assets/bg/airport.jpg",
+    "cafe": "assets/bg/cafe.jpg",
+    "citynight": "assets/bg/citynight.jpg",
+    "classroom": "assets/bg/classroom.jpg",
+    "courtyard": "assets/bg/courtyard.jpg",
+    "forest": "assets/bg/forest.jpg",
+    "graveyard": "assets/bg/graveyard.jpg",
+    "hospital": "assets/bg/hospital.jpg",
+    "kitchen": "assets/bg/kitchen.jpg",
+    "livingroom": "assets/bg/livingroom.jpg",
+    "market": "assets/bg/market.jpg",
+    "park": "assets/bg/park.jpg",
+    "rainstreet": "assets/bg/rainstreet.jpg",
+    "room": "assets/bg/room.jpg",
+    "staircase": "assets/bg/staircase.jpg",
+    "summit": "assets/bg/summit.jpg",
+    "village": "assets/bg/village.jpg",
+    "wedding": "assets/bg/wedding.jpg"
+  }
+}

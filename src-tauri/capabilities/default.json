@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "默认能力：仅开放核心默认权限（本作无需文件/网络等敏感权限）",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

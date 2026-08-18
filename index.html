@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#07060d" />
+  <title>第101种理由 · 一个关于爱的叙事游戏</title>
+  <!-- BUILD:ICON -->
+  <link rel="icon" type="image/x-icon" href="assets/ui/favicon.ico" />
+  <!-- /BUILD:ICON -->
+  <!-- BUILD:CSS -->
+  <link rel="stylesheet" href="styles.css" />
+  <!-- /BUILD:CSS -->
+</head>
+<body>
+  <!-- 游戏根容器 -->
+  <div id="game" class="game">
+
+    <!-- 舞台：背景视差层 + 人物层 + 特效层 -->
+    <div id="stage" class="stage" data-parallax>
+      <div id="bgLayer" class="bg-layer"></div>
+      <div id="actorLayer" class="actor-layer"></div>
+      <canvas id="fxCanvas" class="fx-canvas"></canvas>
+      <div id="vignette" class="vignette"></div>
+    </div>
+
+    <!-- 对话区 -->
+    <div id="dialogue" class="dialogue hidden">
+      <div id="speaker" class="speaker"></div>
+      <div id="dialogueText" class="dialogue-text"></div>
+      <div id="advanceHint" class="advance-hint">▼</div>
+    </div>
+
+    <!-- 选项区 -->
+    <div id="choices" class="choices hidden"></div>
+
+    <!-- 章节结尾字幕 -->
+    <div id="endCard" class="end-card hidden"></div>
+
+    <!-- 过渡旁白 -->
+    <div id="transition" class="transition hidden">
+      <div id="transitionText" class="transition-text"></div>
+    </div>
+
+    <!-- 记忆卡片 hub -->
+    <div id="hub" class="hub hidden">
+      <svg class="hub-thread" viewBox="0 0 720 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <path d="M30 340 C 150 120, 290 120, 360 210 C 430 300, 570 120, 690 340"
+              fill="none" stroke="#d94b5a" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+        <path d="M30 340 C 150 120, 290 120, 360 210 C 430 300, 570 120, 690 340"
+              fill="none" stroke="#d94b5a" stroke-width="6" stroke-linecap="round" opacity="0.16" stroke-dasharray="1 16"/>
+        <circle cx="150" cy="205" r="2" fill="#e8a87c"/>
+        <circle cx="570" cy="205" r="2" fill="#e8a87c"/>
+        <path d="M360 196 c-1.3-2.4-4.4-2.8-6.1-0.7 -0.7 0.9 -0.7 2 0 2.9 l6.1 6.5 6.1-6.5 c0.7-0.9 0.7-2 0-2.9 -1.7-2.1-4.8-1.7-6.1 0.7z"
+              fill="#e88ab0"/>
+        <circle cx="360" cy="210" r="2.6" fill="#f2c879"/>
+      </svg>
+      <div id="hubNarration" class="hub-narration"></div>
+      <div id="cardGrid" class="card-grid"></div>
+      <div id="hubHint" class="hub-hint">点击亮起的记忆卡片，进入那段故事</div>
+    </div>
+
+    <!-- 开屏手写 -->
+    <div id="opening" class="opening">
+      <div id="openingText" class="opening-text"></div>
+      <div id="openingHint" class="opening-hint">▼ 点击继续</div>
+    </div>
+
+    <!-- 标题页 -->
+    <div id="titleScreen" class="title-screen hidden">
+      <div id="titleBg" class="title-bg"></div>
+      <div class="title-vignette"></div>
+      <div class="title-content">
+        <div id="titleBadge" class="title-badge"></div>
+        <div class="title-main">第101种理由</div>
+        <div class="title-sub">—— 一个关于爱的叙事游戏</div>
+        <div class="title-btns">
+          <button id="startBtn" class="title-btn primary">开始游戏</button>
+          <button id="aboutBtn" class="title-btn">游戏介绍</button>
+          <button id="settingsBtn" class="title-btn">设置</button>
+        </div>
+        <div class="title-start">点击任意处开始</div>
+      </div>
+    </div>
+
+    <!-- 游戏介绍页 -->
+    <div id="intro" class="intro hidden">
+      <div class="intro-scroll">
+        <div id="introBadge" class="intro-badge"></div>
+        <h1 id="introHeading" class="intro-heading"></h1>
+        <div id="introAbout" class="intro-about"></div>
+        <h2 class="intro-h2">✦ 八个故事 ✦</h2>
+        <div id="introStories" class="intro-stories"></div>
+        <h2 class="intro-h2">✦ 人物 Q 版 ✦</h2>
+        <div id="introQ" class="intro-q"></div>
+        <h2 class="intro-h2">✦ 玩法 ✦</h2>
+        <ul id="introTips" class="intro-tips"></ul>
+        <h2 class="intro-h2">✦ 配音 ✦</h2>
+        <ul id="introVoice" class="intro-voice"></ul>
+        <div id="introThanks" class="intro-thanks"></div>
+        <button id="introBackBtn" class="title-btn">返回标题</button>
+      </div>
+    </div>
+
+    <!-- 终章心形 -->
+    <div id="finale" class="finale hidden">
+      <div id="heartWrap" class="heart-wrap"></div>
+      <div id="finaleText" class="finale-text"></div>
+    </div>
+
+    <!-- 片尾 -->
+    <div id="credits" class="credits hidden">
+      <div id="creditsText" class="credits-text"></div>
+    </div>
+
+    <!-- 彩蛋 -->
+    <div id="egg" class="egg hidden">
+      <div id="eggText" class="egg-text"></div>
+    </div>
+
+    <!-- 顶部进度/菜单 -->
+    <div id="topbar" class="topbar hidden">
+      <div id="chapterLabel" class="chapter-label"></div>
+      <button id="menuBtn" class="menu-btn" title="菜单">☰</button>
+    </div>
+
+    <!-- 菜单面板 -->
+    <div id="menu" class="menu hidden">
+      <button id="continueBtn" class="menu-item">继续游戏</button>
+      <button id="restartBtn" class="menu-item">从头开始</button>
+      <button id="muteBtn" class="menu-item">音乐：开</button>
+      <button id="voiceBtn" class="menu-item">配音：开</button>
+      <button id="bgmBtn" class="menu-item">后台音乐：关</button>
+      <button id="introBtn" class="menu-item">游戏介绍</button>
+      <button id="closeMenuBtn" class="menu-item">关闭</button>
+    </div>
+
+    <!-- 设置面板（开始页即可打开；音乐/配音/后台音乐） -->
+    <div id="settings" class="settings hidden">
+      <div class="settings-title">设置</div>
+      <button id="settingsMusicBtn" class="menu-item">音乐：开</button>
+      <button id="settingsVoiceBtn" class="menu-item">配音：开</button>
+      <button id="settingsBgmBtn" class="menu-item">后台音乐：关</button>
+      <button id="settingsCloseBtn" class="menu-item">关闭</button>
+    </div>
+
+  </div>
+
+  <!-- BUILD:JS -->
+  <script src="js/data.js"></script>
+  <script src="js/voice.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/engine.js"></script>
+  <!-- /BUILD:JS -->
+</body>
+</html>

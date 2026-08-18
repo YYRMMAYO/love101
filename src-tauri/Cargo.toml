@@ -1,0 +1,26 @@
+[package]
+name = "love101"
+version = "1.0.0"
+description = "第101种理由 · 一个关于爱的叙事游戏"
+authors = ["love101"]
+edition = "2021"
+
+# 生成两个目标：桌面二进制 + 移动端库（Tauri v2 标准）
+[lib]
+name = "love101_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

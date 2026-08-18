@@ -1,0 +1,67 @@
+{
+ "shi_lihua": {
+  "desc": "a 92-year-old Chinese grandfather, silver-white hair neatly combed, deeply wrinkled kind face, small gentle warm eyes squinting with a soft tender smile, wearing a simple dark blue cotton Chinese mandarin jacket with frog buttons over a gray knit sweater, kind and dignified elderly aura, half-body portrait, sitting calmly",
+  "provider": "qwen",
+  "verdict": "1) 人物为一位92岁中国祖父，银白色头发整齐梳理，面部皱纹深刻但表情慈祥，眼睛小而温和，微眯着带有柔和的微笑，符合“温暖亲切”的气质。穿着深蓝色中式立领棉布夹克（有盘扣），内搭灰色针织毛衣，整体服饰与描述一致。半身像，坐姿平静，符合“稳重、尊严的长者”形象。性别、年龄、服饰均符合。\n\n2) 五官比例协调，无畸形或扭曲；手指自然交叠，无多指或异常形态；肢体姿态自然放松。表情温和自然，嘴角上扬呈柔和微笑，眼神温和不瞪眼，无脸红、恐怖谷感或其他怪异表现。\n\n3) 图像中无水印、logo或乱码文字，背景干净，无干扰元素。\n\n4) 画质清晰，色彩柔和，光影处理细腻，风格统一于写实偏插画风的动漫风格，具有较高艺术性，视觉效果良好，整体美观协调。\n\n可用",
+  "accepted": true
+ },
+ "mudan": {
+  "desc": "a warm kind Chinese woman in her late forties, long dark hair tied back simply, slightly tanned skin with soft fine wrinkles around the eyes, gentle hearty honest smile, wearing a simple rust-orange apron over a plain beige blouse, fruit vendor at a metro station, down-to-earth motherly and friendly",
+  "provider": "qwen",
+  "verdict": "1) 人物为一位中年女性，年龄符合“四十多岁末期”，性别为女性。头发为黑色长发，简单地扎在脑后，符合“long dark hair tied back simply”。肤色略带古铜色，有轻微的细纹围绕眼周，表现出自然的岁月痕迹。表情为温暖、真诚、开朗的笑容，符合“gentle hearty honest smile”。穿着一件简单的米白色衬衫，外搭锈橙色围裙，围裙上有少量白色斑点（可能是面粉或果渍），符合“fruit vendor at a metro station”的设定。整体气质亲和、母亲般慈祥，符合“down-to-earth motherly and friendly”描述。\n\n2) 五官比例协调，眼睛大小适中，眼神温和，无瞪眼或怪异表情。嘴角上扬自然，牙齿露出适度，无夸张或恐怖谷感。面部皮肤纹理细腻，皱纹自然分布于眼角和嘴角，符合年龄特征。无多指、肢体畸形或扭曲现象，手部未显示，无需判断。\n\n3) 图像中无水印、logo或乱码文字，背景干净，无干扰元素。\n\n4) 画质清晰，线条流畅，色彩柔和，风格统一为日式动漫/插画风，符合恋爱叙事游戏的人物立绘审美标准。整体视觉效果温馨、亲切，具有良好的艺术表现力。\n\n5) 可用",
+  "accepted": true
+ },
+ "li_juxin": {
+  "desc": "a quiet devoted Chinese man around fifty, short black hair greying at the temples, kind tired eyes with soft wrinkles, plain worn casual work clothes, a husband who tenderly cares for his blind wife, mature gentle and steady",
+  "provider": "qwen",
+  "verdict": "1) 该角色为中年男性，年龄约五十岁，短黑发两侧有灰白发丝，符合“greying at the temples”描述。面部有柔和的皱纹，眼神温和略带疲惫，表情自然亲切，体现“kind tired eyes with soft wrinkles”。穿着深色衬衫与卡其色裤子，衣着朴素、略显日常磨损，符合“plain worn casual work clothes”。整体气质沉稳、温柔、成熟，符合“a quiet devoted Chinese man”和“tenderly cares for his blind wife”的设定。性别、年龄、服饰均符合。\n\n2) 五官比例协调，无畸形或扭曲；手指未完全展示但可见部分正常，无多指或异常；肢体结构自然，姿态放松，双手插兜，动作合理。表情温和，嘴角微扬，眼神柔和，无瞪眼、脸红、怪异或恐怖谷感，情绪表达自然。\n\n3) 图像中无水印、logo或乱码文字，背景干净，无附加信息干扰。\n\n4) 画质清晰，线条流畅，色彩柔和统一，具有日式动漫风格（类似Ghibli或现代叙事游戏美术风格），人物绘制细腻，光影处理得当，整体风格统一且美观。\n\n可用",
+  "accepted": true
+ },
+ "driver": {
+  "desc": "a plain middle-aged Chinese man in his forties, short neat black hair, simple casual jacket over a t-shirt, taxi driver, honest down-to-earth look with a friendly tired smile, weathered mature face",
+  "provider": "qwen",
+  "verdict": "1) 该角色为中年男性，年龄约四十岁，短而整齐的黑发，穿着简单的休闲夹克搭配T恤，整体形象符合“普通中年华人出租车司机”的设定。面部特征成熟、略显疲惫但带有温和微笑，表情真诚朴素，具有踏实可靠的感觉，符合“诚实、平易近人、略带倦意的友好笑容”描述。\n\n2) 五官比例协调，无畸形、多指或肢体扭曲现象。眼睛自然睁开，无瞪眼或怪异表情；肤色均匀，无脸红或异常发红区域，表情温和自然，无恐怖谷效应。\n\n3) 图像中无水印、logo或乱码文字，背景干净，无干扰元素。\n\n4) 画质清晰，线条流畅，色彩柔和统一，符合现代日式动漫风格，人物绘制精致且风格一致，视觉效果良好。\n\n可用",
+  "accepted": true
+ },
+ "q_abao": {
+  "desc": "chibi Q-version cute character of a middle-aged Chinese man in his forties, short black hair, kind warm smile, dark blue work jacket, breakfast vendor, adorable kawaii chibi style, a grown man not a child",
+  "provider": "qwen",
+  "verdict": "1) 该角色为中年男性，约四十岁，短黑发，面带温暖微笑，穿着深蓝色工作夹克，左胸口袋处有蘑菇图案，符合“早餐摊贩”设定。整体风格为Q版可爱（chibi kawaii），虽为卡通化但明显是成年男性，非儿童形象，性别、年龄、服饰均符合要求。\n\n2) 五官比例协调，无畸形、多指或肢体扭曲现象。眼睛微闭呈笑意状，表情自然温和，无瞪眼、怪异或恐怖谷感，脸颊略带红晕但属正常喜感表现，不突兀。\n\n3) 图像中无水印、logo或乱码文字，干净清晰。\n\n4) 画质良好，线条流畅，色彩统一，符合日系动漫/插画风格，整体视觉效果和谐美观，Q版风格一致且可爱。\n\n可用",
+  "accepted": true
+ },
+ "q_lin_xiao": {
+  "desc": "chibi Q-version cute character of a young adult Chinese woman teacher in her twenties, long black hair, gentle warm smile, wearing a simple neat teacher outfit: soft cardigan over a blouse and long skirt, holding a book, NOT a school uniform and NOT a student, adorable kawaii chibi style",
+  "provider": "qwen",
+  "verdict": "1) 该角色为一位年轻女性，年龄约二十多岁，黑色长发，扎着双马尾，穿着浅色开衫、蓝色衬衫（系有蝴蝶结）和深绿色长裙，手持一本打开的书。整体形象符合“教师”设定，但风格偏向日系动漫少女，而非典型的中国教师形象。服装虽简洁得体，但更接近学生或文艺青年风格，略显年轻化，与“中国女教师”的正式感略有出入。不过并未穿校服，也非学生，符合“非学生”要求。画风为可爱Q版风格，但并非严格意义上的“chibi”（比例偏正常），面部比例稍大，接近半Q版，不完全符合“chibi Q-version”标准。\n\n2) 五官清晰自然：眼睛大小适中，棕色眼瞳，眼神温和；鼻子小巧，嘴巴微笑自然，无夸张或恐怖谷感。脸颊微红，属于常见可爱风格表现，非病态脸红。手指结构正常，五指分明，无多指或扭曲。肢体比例协调，姿势自然。\n\n3) 图像中无水印、logo或乱码文字，背景干净。\n\n4) 画质清晰，线条流畅，色彩柔和统一，风格为日系清新动漫风，整体美观，具有良好的视觉效果，符合“好看”标准。\n\n5) 可用",
+  "accepted": true
+ },
+ "abao": {
+  "desc": "a middle-aged Chinese man in his late forties, weathered tanned face with deep laugh lines and light stubble, greying hair at the temples, tired kind gentle eyes, wearing a worn dark blue work jacket over a white undershirt, street breakfast vendor, warm dependable uncle look, clearly a mature middle-aged man NOT a young man",
+  "provider": "qwen",
+  "verdict": "1) 人物为中年男性，年龄约四五十岁，面部有明显皱纹和笑纹，肤色偏棕黄，符合“ weathered tanned face”；头发两侧灰白，发际线自然后移，符合“greying hair at the temples”；眼神温和略带疲惫，表情亲切慈祥，符合“tired kind gentle eyes”；穿着深蓝色工装外套搭配白色内衬，衣物质感略显磨损，符合“worn dark blue work jacket over a white undershirt”；整体气质温暖可靠，有“street breakfast vendor”和“warm dependable uncle”的感觉，明确为成熟中年男性，非年轻男子。✅\n\n2) 五官比例协调，眼、鼻、嘴位置自然，无畸形或扭曲；手指未显示，但可见肢体结构正常，无多指或异常形态；表情温和微笑，眼神柔和，无瞪眼、脸红、恐怖谷感等异常现象。✅\n\n3) 图像中无水印、logo或乱码文字，背景干净，无干扰元素。✅\n\n4) 画质清晰，光影处理细腻，尤其是肩部与脸部的光晕效果增强温暖氛围；风格为写实向动漫风格（semi-realistic anime），线条流畅，色彩过渡自然，整体视觉统一且美观。✅\n\n可用",
+  "accepted": true
+ },
+ "q_mudan": {
+  "desc": "chibi Q-version cute character with big head small body 2-3 heads tall, of a middle-aged Chinese woman in her late forties, long dark hair with a few grey streaks tied in a low bun, small smile lines at the eyes, warm motherly gentle smile, wearing an orange-red apron over a plain blouse, fruit vendor, adorable kawaii chibi style, clearly a grown middle-aged woman NOT a girl",
+  "provider": "qwen",
+  "verdict": "1) 该角色为Q版可爱风格，头部比例较大，身体较小，整体高度约为2-3个头高，符合“chibi”特征。角色为中年女性，年龄约40多岁，有几缕灰白发丝，长黑发扎成低丸子头，面部有轻微笑纹，表情温和慈祥，带有母亲般的温暖微笑。穿着橙红色围裙搭配浅色衬衫，符合水果摊贩设定。整体形象为成熟中年女性，非少女，符合描述。\n\n2) 五官端正，眼睛大而明亮但不过度夸张，无瞪眼或怪异表情；脸颊微红自然，属可爱风格的健康红晕，不显恐怖谷感。无多指、肢体扭曲或畸形问题，手指未显示但身体比例协调。表情自然温和，符合“温柔母亲”气质。\n\n3) 图像中无水印、logo或乱码文字，背景干净简洁。\n\n4) 画质清晰，线条流畅，色彩柔和统一，具有典型的日系动漫风格，符合kawaii chibi审美，整体视觉效果美观协调。\n\n可用",
+  "accepted": true
+ },
+ "q_zhang_xiying": {
+  "desc": "chibi Q-version cute character with big head small body 2-3 heads tall, of a middle-aged Chinese woman in her forties, long dark hair, small smile lines, gentle serene warm motherly smile, wearing a plain modest cardigan, adorable kawaii chibi style, clearly a grown middle-aged woman NOT a young girl",
+  "verdict": "1) 该角色为中等大小头部、比例协调的立绘，非“chibi Q-version”风格（头部与身体比例约为1:1.5，不符合2-3头身的小身体大头特征）；人物面部年轻化明显，眼神清澈，无明显中年女性特征（如眼角纹、皮肤松弛等），整体气质更接近少女或年轻女性，而非四十岁左右的成熟中国女性；服饰为浅色针织开衫搭配高领毛衣，虽朴素但风格偏青春，不完全符合“plain modest cardigan”的中年母亲感。因此**性别、年龄、服饰均不完全符合描述**。\n\n2) 五官清晰，无畸形、多指或肢体扭曲；眼睛大小适中，瞳孔自然，无瞪眼或怪异表情；微笑线条柔和，脸颊有轻微红晕，但属于可爱风格的正常表现，未达恐怖谷或不适程度，表情温和自然。\n\n3) 图像中无水印、logo或乱码文字。\n\n4) 画质清晰，色彩柔和，线条流畅，整体为日系动漫风格，统一且美观，具有良好的视觉表现力。\n\n5) 需重绘",
+  "accepted": false
+ },
+ "ke_meie": {
+  "desc": "a 72-year-old Chinese grandmother, silver-white hair tied in a neat low bun, gentle deeply wrinkled face with a tender serene smile, wearing a simple warm brown cardigan over a plain blouse, sitting calmly in an old wheelchair with quiet dignity, a gentle devoted old wife, half-body portrait",
+  "provider": "qwen",
+  "verdict": "1) 人物为一位72岁左右的中国祖母，银白色头发整齐地盘成低发髻，面部有自然深刻的皱纹，表情温和宁静，嘴角微扬，展现出慈祥安详的微笑。穿着朴素温暖的棕色针织开衫，内搭浅色衬衫，坐在轮椅上，姿态端庄从容，整体形象符合“温柔、专注的老妻子”设定。性别、年龄、服饰均符合描述。\n\n2) 五官比例协调，眼睛自然柔和，无瞪眼或怪异表情；手指结构正常，无多指或扭曲现象；肢体比例合理，手部交叠自然，佩戴一枚戒指，细节处理得当。表情自然温和，无脸红、恐怖谷感或不自然僵硬。\n\n3) 图像中无水印、logo或乱码文字，背景简洁干净。\n\n4) 画质清晰，线条流畅，色彩柔和统一，采用写实与动漫风格结合的手法，整体风格和谐美观，符合恋爱叙事游戏的人物立绘审美标准。\n\n可用",
+  "accepted": true
+ },
+ "huang_daqing": {
+  "desc": "an 84-year-old Chinese grandfather, neatly combed silver-white hair, deeply wrinkled weathered kind face, warm gentle squinting smile, wearing a simple faded dark green cotton jacket over a plain shirt, a devoted old husband who pushes his wife's old wheelchair along the seaside old street every day, kind steady and dignified, half-body portrait, clean complete facial features with intact eyes nose and mouth, no dark patches, no holes, no glitch artifacts",
+  "provider": "qwen",
+  "verdict": "1) 人物为一位84岁中国爷爷，银白色头发整齐梳理，面部皱纹深刻、饱经风霜但温和慈祥，带有温暖的眯眼微笑，穿着一件朴素的暗绿色棉夹克，内搭白色普通衬衫。整体形象符合“每日推着妻子旧轮椅在海边老街散步的忠诚老丈夫”设定，性别、年龄、服饰均符合描述。半身像构图完整，面部五官清晰无缺失，眼睛、鼻子、嘴巴结构完整，无黑斑、孔洞或异常瑕疵。\n\n2) 五官比例协调，无畸形、多指或肢体扭曲现象。表情自然温和，眼神柔和，嘴角上扬呈亲切微笑，无瞪眼、惊恐、脸红等异常表现，无恐怖谷效应，整体情绪传达出稳重与温情。\n\n3) 图像中无水印、logo或乱码文字，背景简洁干净，无干扰元素。\n\n4) 画质清晰，线条流畅，色彩柔和，光影处理细腻，具有统一的动漫风格，风格偏向写实与手绘结合，视觉效果美观且富有情感表达力。\n\n可用",
+  "accepted": true
+ }
+}

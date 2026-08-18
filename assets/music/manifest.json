@@ -1,0 +1,12 @@
+{
+  "track1": {
+    "file": "track1.mp3",
+    "title": "特别的人",
+    "duration": 259.1
+  },
+  "track2": {
+    "file": "track2.mp3",
+    "title": "静音恋人",
+    "duration": 206.6
+  }
+}

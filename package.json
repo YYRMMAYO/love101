@@ -1,0 +1,21 @@
+{
+  "name": "love101",
+  "version": "1.0.0",
+  "private": true,
+  "description": "第101种理由 · 一个关于爱的叙事游戏（Capacitor 安卓打包壳）",
+  "scripts": {
+    "build:web": "python tools/build.py",
+    "prep:apk": "python tools/build_apk.py",
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android",
+    "apk:debug": "cd android && gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}

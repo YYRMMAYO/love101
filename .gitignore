@@ -1,0 +1,34 @@
+# 敏感配置（含 API Key，严禁上传）
+.env
+
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+apk_dist/
+desktop_dist/
+src-tauri/target/
+
+# Android 构建产物与本地配置
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/capacitor-cordova-android-plugins/build/
+*.apk
+*.aab
+
+# 签名密钥（严禁上传）
+*.keystore
+*.jks
+
+# Python 缓存与中间产物
+__pycache__/
+*.pyc
+tools/_bg_backup/
+tools/_char_backup/
+
+# 系统文件
+.DS_Store
+Thumbs.db

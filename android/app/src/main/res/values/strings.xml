@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">第101种理由</string>
+    <string name="title_activity_main">第101种理由</string>
+    <string name="package_name">com.love101.game</string>
+    <string name="custom_url_scheme">com.love101.game</string>
+</resources>

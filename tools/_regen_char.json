@@ -1,0 +1,72 @@
+{
+ "abao_smile": {
+  "desc": "a handsome Chinese man in his forties, short black hair, gentle warm smile, soft kind eyes, dark blue work jacket, breakfast vendor, tender expression",
+  "provider": "qwen",
+  "verdict": "1) 人物为一位男性，年龄看起来约在三十至四十岁之间，符合“四十岁左右”的描述；短黑发、温和温暖的微笑、柔和友善的眼睛、深蓝色工作夹克，整体形象符合早餐摊贩（breakfast vendor）的设定。虽然未明确显示其职业细节（如摊位或食物），但胸前有食物图案（可能是包子或馒头），暗示其与早餐相关，整体气质温柔亲切，符合“tender expression”描述。\n\n2) 五官端正，面部比例协调，无畸形、多指或肢体扭曲现象。手指未完全展示，但可见部分正常，无异常。\n\n3) 图像中无水印、logo 或乱码文字，背景干净，无干扰元素。\n\n4) 画质清晰，线条流畅，色彩搭配自然，光影处理得当，具有统一的动漫风格，整体视觉效果美观，符合高质量立绘标准。\n\n5) 可用"
+ },
+ "abao_sad": {
+  "desc": "a Chinese man in his forties, short black hair, worried sad expression with slightly lowered brows, dark blue work jacket, breakfast vendor, concerned and gentle",
+  "provider": "qwen",
+  "verdict": "1) 人物为一名中年男性，年龄约四十岁，短黑发，面部表情略显忧虑和悲伤，眉毛轻微下垂，符合“worried sad expression with slightly lowered brows”。身穿深蓝色工装夹克，背景有早餐摊位（可见热饮、包子等），符合“breakfast vendor”设定。整体气质温和、关心他人，符合“concerned and gentle”的描述。性别、年龄、服饰均符合要求。\n\n2) 五官比例协调，无畸形；手指未显示，肢体结构正常，无多指或扭曲现象。\n\n3) 图像中无水印、logo或乱码文字，仅背景招牌上有中文“花式千层糕”字样，属合理场景元素，非干扰信息。\n\n4) 画质清晰，线条流畅，色彩搭配自然，动漫风格统一，具有现代日式/中式融合的动画美感，视觉效果良好。\n\n可用"
+ },
+ "q_liu_young": {
+  "desc": "chibi Q-version cute character of a young Chinese man in his twenties, short black hair, earnest gentle face, simple 1950s rural clothes, adorable kawaii chibi style",
+  "provider": "qwen",
+  "verdict": "1) 该角色为Q版可爱风格的年轻男性，短黑发，面部表情温和诚恳，符合“chibi Q-version cute character of a young Chinese man in his twenties”描述。服饰为浅蓝色衬衫搭配米色宽松长裤和黑色鞋子，整体风格朴素，接近1950s农村服饰的简约感，但略显现代（如衬衫剪裁），不过在Q版风格下可接受，基本符合要求。\n\n2) 五官比例协调，眼睛大而有神，符合kawaii风格；手指正常，五指分明，无多指或畸形；肢体比例适中，无扭曲或异常结构。\n\n3) 图像中无水印、logo或乱码文字，背景干净。\n\n4) 画质清晰，线条流畅，色彩柔和，整体风格统一，符合日系动漫Q版人物的审美标准，视觉效果良好。\n\n可用"
+ },
+ "q_xu_young": {
+  "desc": "chibi Q-version cute character of a young Chinese woman in her twenties, hair in a simple bun, gentle shy smile, simple 1950s rural clothes, adorable kawaii chibi style",
+  "provider": "qwen",
+  "verdict": "1) 该角色为Q版可爱风格，符合“chibi”特征。性别为女性，年龄设定为二十岁左右，符合“年轻中国女性”的描述。发型为双麻花辫（非简单发髻），与“simple bun”略有出入；服装为深蓝色围裙搭配浅色上衣和红色鞋子，整体风格偏向乡村朴素，但更接近20世纪中期的儿童或少女服饰，而非明确的1950年代农村妇女装束，略显偏差。\n\n2) 五官比例协调，大眼睛、小鼻子、微笑嘴型符合kawaii风格。手指正常，未见多指或畸形，肢体比例匀称，无扭曲现象。\n\n3) 图像中无水印、logo或乱码文字，干净清晰。\n\n4) 画质清晰，线条流畅，色彩柔和统一，整体采用典型的日式kawaii动漫风格，视觉效果和谐美观，适合用于恋爱叙事游戏。\n\n5) 可用"
+ },
+ "q_li_juxin": {
+  "desc": "chibi Q-version cute character of a middle-aged Chinese man, short black hair, steady warm smile, work jacket, adorable kawaii chibi style",
+  "provider": "qwen",
+  "verdict": "1) 该角色为中年男性，短黑发，穿着工装夹克，面带温暖微笑，符合“chibi Q-version cute character of a middle-aged Chinese man, short black hair, steady warm smile, work jacket, adorable kawaii chibi style”的描述。性别、年龄、服饰均符合要求。\n\n2) 五官比例协调，无畸形、多指或肢体扭曲现象，手指未显示，但整体结构正常。\n\n3) 图像中无水印、logo 或乱码文字。\n\n4) 画质清晰，线条流畅，色彩搭配和谐，风格统一为可爱的日系动漫（kawaii）风格，视觉效果良好。\n\n可用"
+ },
+ "q_chen_mo": {
+  "desc": "chibi Q-version cute character of a young Chinese man in his twenties, short black hair, quiet gentle smile, simple rural clothes, adorable kawaii chibi style",
+  "provider": "qwen",
+  "verdict": "1) 该角色为Q版可爱风格的年轻男性，符合“chibi Q-version cute character of a young Chinese man in his twenties”描述。短黑发、安静温和的微笑、穿着简单朴素的乡村风格衣物（深蓝色衬衫+米色裤子+凉鞋），整体形象符合“simple rural clothes, adorable kawaii chibi style”的设定。性别为男，年龄约二十岁左右，服饰简洁自然，符合要求。\n\n2) 五官比例协调，眼睛大而有神，脸颊微红，表情温柔。手指未显示（手插口袋），无多指或畸形。肢体比例正常，无扭曲或异常结构。\n\n3) 图像中无水印、logo或乱码文字，背景干净整洁。\n\n4) 画质清晰，线条流畅，色彩柔和统一，整体风格为典型的日系/韩系kawaii chibi动漫风格，视觉效果和谐美观，适合用于恋爱叙事游戏。\n\n可用"
+ },
+ "abao": {
+  "desc": "a kind friendly Chinese man around 45 years old, short neat black hair, warm honest smile, gentle eyes, slightly tanned skin, wearing a simple dark blue work jacket over a white shirt, breakfast vendor, approachable and reliable, clean anime character design",
+  "provider": "qwen",
+  "verdict": "1) 该角色为男性，年龄看起来约20-30岁，不符合“45岁”的描述；肤色略带古铜色，符合“稍有晒黑”的设定；发型为短而整齐的黑色头发，符合；穿着深蓝色外套搭配白色衬衫，符合“简单工作夹克”和“白衬衫”的描述；但整体气质更偏向年轻、阳光，而非中年早餐摊贩的稳重可靠感，与“早餐摊贩”职业设定略有偏差。\n\n2) 五官端正，眼睛、鼻子、嘴巴比例协调，无畸形或扭曲；手指未显示，无法判断；肢体结构正常，无多指或异常。\n\n3) 图像中无水印、logo或乱码文字。\n\n4) 画质清晰，线条流畅，色彩柔和，风格统一，属于典型的日式动漫风格，整体美观，符合高质量立绘标准。\n\n5) 需重绘"
+ },
+ "abao_happy": {
+  "desc": "a handsome Chinese man in his forties, short black hair, big happy smile with bright eyes, laughing joyfully, dark blue work jacket, breakfast vendor, cheerful and warm",
+  "provider": "qwen",
+  "verdict": "1) 人物为一位男性，但年龄看起来更接近二十至三十岁，而非四十岁；头发为短黑发，有棕色挑染，符合“短黑发”描述；表情为大笑、明亮的眼睛，笑容灿烂，符合“big happy smile with bright eyes, laughing joyfully”；穿着深色工装夹克（类似深蓝色）并系白色围裙，符合“dark blue work jacket”和“breakfast vendor”的设定；整体气质温暖、开朗，符合“cheerful and warm”。但年龄不符“forties”。\n\n2) 五官比例协调，眼睛、鼻子、嘴巴正常，无畸形；未显示手指或肢体，无法判断多指或扭曲，但可见部分无异常。\n\n3) 画面干净，无水印、logo或乱码文字。\n\n4) 画质清晰，色彩鲜明，线条流畅，风格统一为日式动漫风格，视觉效果良好，符合恋爱叙事游戏立绘的审美标准。\n\n5) 需重绘"
+ },
+ "abao_angry": {
+  "desc": "a Chinese man in his forties, short black hair, serious determined expression, dark blue work jacket, breakfast vendor, protective and firm",
+  "provider": "qwen",
+  "verdict": "1) 人物为男性，年龄看起来在三十至四十岁之间，符合“四十多岁的中国男性”描述；短黑发，表情严肃坚定，穿着深蓝色工作夹克，搭配围裙，符合早餐摊贩的设定；整体气质显得保护性强且坚定，符合“protective and firm”的特征。性别、年龄、服饰均符合要求。\n\n2) 五官清晰自然，无畸形、多指或肢体扭曲现象，手指未显示但无异常迹象，面部比例协调，结构合理。\n\n3) 图像中无水印、logo或乱码文字，干净整洁。\n\n4) 画质清晰，线条流畅，色彩柔和，光影处理得当，具有统一的动漫风格，视觉效果良好，符合高质量立绘标准。\n\n可用"
+ },
+ "abao_shy": {
+  "desc": "a Chinese man in his forties, short black hair, shy embarrassed smile with blush on cheeks, looking slightly away, dark blue work jacket, breakfast vendor",
+  "provider": "qwen",
+  "verdict": "1) 人物为男性，年龄看起来约二十至三十岁，不符合“四十岁”的描述；发型为短黑发，符合；表情略带羞涩微笑，脸颊有红晕，符合“害羞尴尬”的特征；视线略微偏移，符合“看向一侧”；穿着深蓝色工装夹克，左胸口袋上有徽章（类似早餐摊标志），符合“早餐摊贩”设定。但年龄不符。\n\n2) 五官正常，无畸形、多指或肢体扭曲，面部比例协调，手指未显示，无法判断，但整体无异常。\n\n3) 画面中无水印、logo 或乱码文字。\n\n4) 画质清晰，线条流畅，色彩柔和，风格统一于日式动漫风格，视觉效果良好，符合恋爱叙事游戏的审美标准。\n\n5) 需重绘"
+ },
+ "q_mudan": {
+  "desc": "chibi Q-version cute character of a Chinese woman in her forties, long dark hair tied simply, adorable round face, warm smile, red-brown apron, fruit vendor, super cute kawaii chibi style",
+  "provider": "qwen",
+  "verdict": "1) 该角色为女性，但年龄不符合“四十岁”描述，明显为年轻少女（约十几岁），不属于“四十岁中国女性”。发型为双马尾并系有蓝色蝴蝶结，非“简单扎发”。服饰为白色衬衫+红色围裙，符合“果贩”设定，但整体形象更偏向日式动漫少女风格，而非典型的中国中年女性。因此性别正确，年龄和文化特征不符。\n\n2) 五官正常：大眼睛、圆脸、微笑表情，符合Q版可爱风格；手指五指清晰，无多指或畸形；肢体比例协调，无扭曲现象。\n\n3) 图像中无水印、logo或乱码文字，干净清晰。\n\n4) 画质良好，线条流畅，色彩柔和，整体风格统一为典型的日系kawaii chibi风格，视觉效果美观，符合动漫立绘标准。\n\n5) 需重绘"
+ },
+ "q_zhang_xiying": {
+  "desc": "chibi Q-version cute character of a middle-aged Chinese woman, long dark hair, gentle serene smile, plain warm clothes, adorable kawaii chibi style",
+  "provider": "qwen",
+  "verdict": "1) 该角色为年轻女性，非中年女性，且风格为标准动漫风格，并非“chibi Q-version”或“kawaii chibi style”，不符合描述中的“中年”、“Q版”、“可爱小人风格”等特征。性别为女性，年龄偏年轻（约高中生或大学生），服饰为粉色外套+高领毛衣，属于温暖朴素风格，符合“plain warm clothes”部分。\n\n2) 五官端正，眼睛、鼻子、嘴巴比例协调；手指自然，无多指或畸形；肢体比例正常，双手交叠于身前，姿态自然，无扭曲。\n\n3) 图像中无水印、logo或乱码文字。\n\n4) 画质清晰，色彩柔和，线条流畅，整体为典型的日系动漫风格，风格统一，视觉效果良好，美观度高。\n\n5) 需重绘"
+ },
+ "q_lin_xiao": {
+  "desc": "chibi Q-version cute character of a young Chinese woman in her twenties, long black hair, bright cheerful smile, simple teacher clothes, adorable kawaii chibi style",
+  "provider": "qwen",
+  "verdict": "1) 该角色为Q版可爱风格的少女，但年龄设定不符。从外貌特征（如大眼睛、稚嫩脸型、双马尾）来看，更像是初中生或高中生，而非“二十多岁的中国女性”。服饰方面，她穿着典型的日式水手服校服，而非“简单的教师服装”，且整体风格偏向日本动漫中的学生形象，非中国背景。因此性别虽为女性，但年龄和服饰不符合描述。\n\n2) 五官比例协调，眼睛大而有神，带有星形瞳孔特效，符合Q版风格；手指正常，无多指或扭曲现象；肢体比例合理，无畸形。\n\n3) 图像中无水印、logo或乱码文字，干净清晰。\n\n4) 画质良好，线条流畅，色彩鲜明，整体为统一的动漫风格，具有典型的日系萌系Q版美感，视觉效果出色。\n\n5) 需重绘"
+ },
+ "q_abao": {
+  "desc": "chibi Q-version cute character of a Chinese man in his forties, big head small body 2-3 head tall, short black hair, adorable round face, cheerful smile, dark blue jacket, super cute kawaii chibi style",
+  "provider": "qwen",
+  "verdict": "1) 该角色为Q版可爱风格，具有大头小身（约2-3头身）、短黑发、圆脸、开心笑容，穿着深蓝色外套和红色围巾，整体符合“chibi Q-version cute character”的描述。但角色看起来更像青少年或儿童，而非四十多岁的中国男性，年龄不符。\n\n2) 五官比例协调，眼睛大且有星星图案，属于夸张可爱的动漫表现手法；耳朵、鼻子、嘴巴正常，无畸形、多指或肢体扭曲现象。\n\n3) 图像中无水印、logo或乱码文字。\n\n4) 画质清晰，色彩鲜明，线条流畅，整体风格统一，符合日系kawaii chibi动漫风格，视觉效果良好。\n\n5) 需重绘"
+ }
+}

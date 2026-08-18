@@ -1,0 +1,2036 @@
+{
+  "opening_0": {
+    "file": "opening_0.mp3",
+    "speaker": "",
+    "text": "这些故事，都不是编出来的。\n它们散落在真实的人间——\n地铁站口、老宅、集镇、深山、病房、火车站、大山、海边的老街。\n爱，从来不止一种样子。\n我把这几种，讲给你听。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.9,
+      "pitch": 0
+    },
+    "narration_kind": "opening"
+  },
+  "prologue": {
+    "file": "prologue.mp3",
+    "speaker": "",
+    "text": "爱不只是浪漫。它可以是一句“我扶你一下”，可以是半世纪的情书，可以是没有血缘的父子，可以是六千级石阶，可以是“我是你的眼睛”，也可以是“我是他的脑，他是我的脚”。这8个瞬间，都来自真实的人间。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.93,
+      "pitch": 0
+    },
+    "narration_kind": "prologue"
+  },
+  "ch0_s0_l0": {
+    "file": "ch0_s0_l0.mp3",
+    "speaker": "",
+    "text": "地铁站口，永远是人来人往。她在西边摆水果摊，他在东边卖早点，隔着一道斑马线，各过各的日子。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_s0_l1": {
+    "file": "ch0_s0_l1.mp3",
+    "speaker": "",
+    "text": "认识之前，他们一天也说不上几句话。只是每天凌晨四点，总能在同一家批发市场里碰到。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_s0_l2": {
+    "file": "ch0_s0_l2.mp3",
+    "speaker": "",
+    "text": "那天夏天特别热，太阳把柏油路晒得发软。她正弯腰码西瓜，忽然眼前一黑，整个人倒了下去。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_s0_l3": {
+    "file": "ch0_s0_l3.mp3",
+    "speaker": "阿宝",
+    "text": "让一让！让一让！",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.98,
+      "pitch": 0
+    },
+    "char_id": "abao",
+    "narration_kind": "dialogue"
+  },
+  "ch0_s0_l4": {
+    "file": "ch0_s0_l4.mp3",
+    "speaker": "",
+    "text": "第一个冲过来扶她的，是他。他把她半背半架着送到阴凉处，又是掐人中，又是递水。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_s0_l5": {
+    "file": "ch0_s0_l5.mp3",
+    "speaker": "阿宝",
+    "text": "大姐，你没事吧？要不要上医院？",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.98,
+      "pitch": 0
+    },
+    "char_id": "abao",
+    "narration_kind": "dialogue"
+  },
+  "ch0_s0_l6": {
+    "file": "ch0_s0_l6.mp3",
+    "speaker": "牡丹",
+    "text": "没事没事……就是头有点晕。谢谢你啊，兄弟。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.97,
+      "pitch": 0
+    },
+    "char_id": "mudan",
+    "narration_kind": "dialogue"
+  },
+  "ch0_s0_l7": {
+    "file": "ch0_s0_l7.mp3",
+    "speaker": "",
+    "text": "从那天起，他每天收摊前，都会绕过来，帮她把没卖完的水果搬上车。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_s0_l8": {
+    "file": "ch0_s0_l8.mp3",
+    "speaker": "",
+    "text": "她把最后一筐西瓜搬上三轮车，他递过来一瓶水。她没接，却把最红的一个西瓜，往他那边推了推。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_s0_l9": {
+    "file": "ch0_s0_l9.mp3",
+    "speaker": "",
+    "text": "再后来，两个人一起租了间小屋，一起进货，一起在凌晨四点的批发市场里挑最新鲜的橙子。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_s0_c0_l0": {
+    "file": "ch0_s0_c0_l0.mp3",
+    "speaker": "牡丹",
+    "text": "要不……咱俩搭伙过吧。一个人进货，太累。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.97,
+      "pitch": 0
+    },
+    "char_id": "mudan",
+    "narration_kind": "dialogue"
+  },
+  "ch0_s0_c0_l1": {
+    "file": "ch0_s0_c0_l1.mp3",
+    "speaker": "阿宝",
+    "text": "行。其实我早想说了，就怕你笑话我。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.98,
+      "pitch": 0
+    },
+    "char_id": "abao",
+    "narration_kind": "dialogue"
+  },
+  "ch0_s0_c0_l2": {
+    "file": "ch0_s0_c0_l2.mp3",
+    "speaker": "",
+    "text": "两个人对视一眼，都笑了。摊子还是那两个摊子，日子却从此有了照应。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_s0_c0_l3": {
+    "file": "ch0_s0_c0_l3.mp3",
+    "speaker": "",
+    "text": "第二天清晨，他的早点摊上，多了一碗热粥。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_s0_c1_l0": {
+    "file": "ch0_s0_c1_l0.mp3",
+    "speaker": "",
+    "text": "她没开口，只是每天把他搬上车的水果，挑最好的留一份给他。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_s0_c1_l1": {
+    "file": "ch0_s0_c1_l1.mp3",
+    "speaker": "阿宝",
+    "text": "别老给我留。你一个人，吃得了多少？",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.98,
+      "pitch": 0
+    },
+    "char_id": "abao",
+    "narration_kind": "dialogue"
+  },
+  "ch0_s0_c1_l2": {
+    "file": "ch0_s0_c1_l2.mp3",
+    "speaker": "牡丹",
+    "text": "那你天天帮我搬，我总得有点表示。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.97,
+      "pitch": 0
+    },
+    "char_id": "mudan",
+    "narration_kind": "dialogue"
+  },
+  "ch0_s0_c1_l3": {
+    "file": "ch0_s0_c1_l3.mp3",
+    "speaker": "",
+    "text": "推来让去，谁也没说破。可摊子还是那两个摊子，日子却从此有了照应。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_s0_c1_l4": {
+    "file": "ch0_s0_c1_l4.mp3",
+    "speaker": "",
+    "text": "第二天清晨，他的早点摊上，多了一碗热粥。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch0_trans": {
+    "file": "ch0_trans.mp3",
+    "speaker": "",
+    "text": "有些爱，是从一句“我扶你一下”开始的。而有些爱，要用一辈子，一个字一个字地写。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.88,
+      "pitch": 0
+    },
+    "narration_kind": "transition"
+  },
+  "ch1_s0_l0": {
+    "file": "ch1_s0_l0.mp3",
+    "speaker": "",
+    "text": "1957年的冬天，桐庐九岭村。22岁的驻村干部石立华，在村口和一个放寒假回乡的师范生擦肩而过。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch1_s0_l1": {
+    "file": "ch1_s0_l1.mp3",
+    "speaker": "",
+    "text": "第二天，他特意打听找到了她。一聊才知道，两个人都爱看书。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch1_s0_l2": {
+    "file": "ch1_s0_l2.mp3",
+    "speaker": "张梅兰",
+    "text": "他枕头底下，《收获》《东海》《人民文学》《萌芽》都有。我当时就有一个好感：这个人很爱学习，也不简单。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.86,
+      "pitch": -2
+    },
+    "char_id": "zhang_meilan",
+    "narration_kind": "dialogue"
+  },
+  "ch1_s0_l3": {
+    "file": "ch1_s0_l3.mp3",
+    "speaker": "",
+    "text": "短暂相处后，两人回到各自的岗位。书信，成了唯一的联系。每周一封，雷打不动。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch1_s0_l4": {
+    "file": "ch1_s0_l4.mp3",
+    "speaker": "",
+    "text": "他爱写诗。每封信里，他都会为她写几句。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch1_s0_l5": {
+    "file": "ch1_s0_l5.mp3",
+    "speaker": "石立华",
+    "text": "春天的景色的确诱人，特别是你诗里描写的富春江，更诱惑人心。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "audiobook_male_1",
+      "speed": 0.88,
+      "pitch": -2
+    },
+    "char_id": "shi_lihua",
+    "narration_kind": "dialogue"
+  },
+  "ch1_s0_l6": {
+    "file": "ch1_s0_l6.mp3",
+    "speaker": "张梅兰",
+    "text": "你的信，我都留着。心里的话，只有两个人知道。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.86,
+      "pitch": -2
+    },
+    "char_id": "zhang_meilan",
+    "narration_kind": "dialogue"
+  },
+  "ch1_s0_l7": {
+    "file": "ch1_s0_l7.mp3",
+    "speaker": "",
+    "text": "那些信，她到现在还留着，厚厚一摞，用一根红绸带扎着。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch1_s0_l8": {
+    "file": "ch1_s0_l8.mp3",
+    "speaker": "",
+    "text": "有人问张梅兰，爱情保鲜的秘诀是什么？",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch1_s0_l9": {
+    "file": "ch1_s0_l9.mp3",
+    "speaker": "张梅兰",
+    "text": "喜欢就是秘诀。因为喜欢，每一天都是新鲜的，每一天都很甜蜜。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.86,
+      "pitch": -2
+    },
+    "char_id": "zhang_meilan",
+    "narration_kind": "dialogue"
+  },
+  "ch1_s0_l10": {
+    "file": "ch1_s0_l10.mp3",
+    "speaker": "",
+    "text": "2024年，92岁的石立华摔伤住院。90岁的张梅兰每天去医院，风雨无阻。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch1_s0_l11": {
+    "file": "ch1_s0_l11.mp3",
+    "speaker": "",
+    "text": "家人劝她休息，她只回一句：“看不到他，我不放心。”",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch1_s0_l12": {
+    "file": "ch1_s0_l12.mp3",
+    "speaker": "",
+    "text": "手术后还在昏迷中的他，嘴里一直喊着她的名字——张梅兰。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch1_s0_c0_l0": {
+    "file": "ch1_s0_c0_l0.mp3",
+    "speaker": "张梅兰",
+    "text": "看不到他，我不放心。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.86,
+      "pitch": -2
+    },
+    "char_id": "zhang_meilan",
+    "narration_kind": "dialogue"
+  },
+  "ch1_s0_c0_l1": {
+    "file": "ch1_s0_c0_l1.mp3",
+    "speaker": "",
+    "text": "护士劝不住，就每天在病房门口，替她留一把椅子。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch1_s0_c1_l0": {
+    "file": "ch1_s0_c1_l0.mp3",
+    "speaker": "",
+    "text": "她把他当年写的信，一封一封念给他听。念到“富春江”三个字，他紧闭的眼睛，动了动。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch1_trans": {
+    "file": "ch1_trans.mp3",
+    "speaker": "",
+    "text": "有些爱，写在纸上。而有些爱，写在没有血缘的父子之间。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.88,
+      "pitch": 0
+    },
+    "narration_kind": "transition"
+  },
+  "ch2_s0_l0": {
+    "file": "ch2_s0_l0.mp3",
+    "speaker": "",
+    "text": "1984年，18岁的吉官兵徒步走到集镇，只想找个落脚的地方。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch2_s0_l1": {
+    "file": "ch2_s0_l1.mp3",
+    "speaker": "",
+    "text": "收留他的，是独居的聋哑老人董德贵。老人不会说话，却把热饭热菜端上桌，把他当儿子待。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch2_s0_l2": {
+    "file": "ch2_s0_l2.mp3",
+    "speaker": "",
+    "text": "有时他回家晚了，老人非要等他回来，才肯去睡。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch2_s0_l3": {
+    "file": "ch2_s0_l3.mp3",
+    "speaker": "吉官兵",
+    "text": "他为我洗衣做饭，我为他养老送终。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.97,
+      "pitch": 0
+    },
+    "char_id": "ji_guanbing",
+    "narration_kind": "dialogue"
+  },
+  "ch2_s0_l4": {
+    "file": "ch2_s0_l4.mp3",
+    "speaker": "",
+    "text": "这一句承诺，他守了三十七年。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch2_s0_l5": {
+    "file": "ch2_s0_l5.mp3",
+    "speaker": "",
+    "text": "三年前，老人患上了老年痴呆，每天早晚要喂两次药。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch2_s0_l6": {
+    "file": "ch2_s0_l6.mp3",
+    "speaker": "",
+    "text": "他怕老人走丢，做了个挂牌，写上自己的电话，挂在老人裤腰上。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch2_s0_l7": {
+    "file": "ch2_s0_l7.mp3",
+    "speaker": "",
+    "text": "那挂牌他缝了又缝，边角被老人的手磨得发亮。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch2_s0_l8": {
+    "file": "ch2_s0_l8.mp3",
+    "speaker": "吉官兵",
+    "text": "他没有儿子。我就是他儿子。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.97,
+      "pitch": 0
+    },
+    "char_id": "ji_guanbing",
+    "narration_kind": "dialogue"
+  },
+  "ch2_s0_l9": {
+    "file": "ch2_s0_l9.mp3",
+    "speaker": "",
+    "text": "女儿耳濡目染。2012年老人摔伤下了病危通知，女儿斩钉截铁：“哪怕是送到武汉、北京，也要治好爷爷。”",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch2_trans": {
+    "file": "ch2_trans.mp3",
+    "speaker": "",
+    "text": "有些父子，没有血缘，却有比血缘更深的情。而有些爱，是用一把凿子，在悬崖上凿出来的。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.88,
+      "pitch": 0
+    },
+    "narration_kind": "transition"
+  },
+  "ch3_s0_l0": {
+    "file": "ch3_s0_l0.mp3",
+    "speaker": "",
+    "text": "他6岁那年，磕断了门牙。山里有个习俗：让新娘子的手在嘴里摸一下，新牙就会长出来。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s0_l1": {
+    "file": "ch3_s0_l1.mp3",
+    "speaker": "",
+    "text": "16岁的徐朝清，成了别人的新娘。他站在轿子前，任她温暖的手在嘴里轻轻一摸。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s0_l2": {
+    "file": "ch3_s0_l2.mp3",
+    "speaker": "",
+    "text": "从此，不管谁问他长大要娶什么样的媳妇，他总是认真地说：“就想要徐姑姑那样的人儿。”",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s0_l3": {
+    "file": "ch3_s0_l3.mp3",
+    "speaker": "",
+    "text": "她26岁守了寡，独自拉扯四个孩子。她编草鞋卖，一双才五分钱，连三分钱的盐都买不起。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s0_l4": {
+    "file": "ch3_s0_l4.mp3",
+    "speaker": "",
+    "text": "有一回她背着小儿子去河边打水，脚下一滑，母子俩栽进河里。是他路过，跳下去把人救了上来。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s0_l5": {
+    "file": "ch3_s0_l5.mp3",
+    "speaker": "村民",
+    "text": "你个后生，找什么样的姑娘不好，偏找个带四个娃的寡妇？",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.99,
+      "pitch": 1
+    },
+    "emotion": "angry",
+    "emotion_voice": "angry",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s0_l6": {
+    "file": "ch3_s0_l6.mp3",
+    "speaker": "刘国江",
+    "text": "她是我认定的人。我不怕人说。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-qingse",
+      "speed": 1.0,
+      "pitch": 1
+    },
+    "emotion": "firm",
+    "emotion_voice": "calm",
+    "char_id": "liu_young",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s0_l7": {
+    "file": "ch3_s0_l7.mp3",
+    "speaker": "刘国江",
+    "text": "跟我走，上山。没人找得到我们。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-qingse",
+      "speed": 0.98,
+      "pitch": 0
+    },
+    "char_id": "liu_young",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s0_l8": {
+    "file": "ch3_s0_l8.mp3",
+    "speaker": "徐朝清",
+    "text": "我比你大十岁。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-shaonv",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "char_id": "xu_young",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s0_l9": {
+    "file": "ch3_s0_l9.mp3",
+    "speaker": "刘国江",
+    "text": "我不在乎。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-qingse",
+      "speed": 0.98,
+      "pitch": 0
+    },
+    "char_id": "liu_young",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s0_c0_l0": {
+    "file": "ch3_s0_c0_l0.mp3",
+    "speaker": "徐朝清",
+    "text": "你还年轻，别把一辈子耗在我身上。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-shaonv",
+      "speed": 0.92,
+      "pitch": -1
+    },
+    "emotion": "sad",
+    "emotion_voice": "sad",
+    "char_id": "xu_young",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s0_c0_l1": {
+    "file": "ch3_s0_c0_l1.mp3",
+    "speaker": "刘国江",
+    "text": "没有你，这一辈子才白过了。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-qingse",
+      "speed": 0.98,
+      "pitch": 0
+    },
+    "char_id": "liu_young",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s0_c0_l2": {
+    "file": "ch3_s0_c0_l2.mp3",
+    "speaker": "",
+    "text": "天没亮，他背起最小的孩子，拉着她，走进了海拔一千五百米的深山老林。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s0_c1_l0": {
+    "file": "ch3_s0_c1_l0.mp3",
+    "speaker": "徐朝清",
+    "text": "好。我跟你走。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-shaonv",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "char_id": "xu_young",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s0_c1_l1": {
+    "file": "ch3_s0_c1_l1.mp3",
+    "speaker": "",
+    "text": "第二天，村里再也没人见过他们。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s0_c1_l2": {
+    "file": "ch3_s0_c1_l2.mp3",
+    "speaker": "",
+    "text": "山高林密，从此多了一盏灯，多了一个家。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s1_l0": {
+    "file": "ch3_s1_l0.mp3",
+    "speaker": "",
+    "text": "山太高，路太险。她每次下山，他都提心吊胆。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s1_l1": {
+    "file": "ch3_s1_l1.mp3",
+    "speaker": "",
+    "text": "从搬上山的那天起，他就开始在山崖间凿石阶。一凿，就是半个世纪。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s1_l2": {
+    "file": "ch3_s1_l2.mp3",
+    "speaker": "",
+    "text": "50年，铁钎凿烂了二十多把。他一手一手，凿出了6208级台阶。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s1_l3": {
+    "file": "ch3_s1_l3.mp3",
+    "speaker": "",
+    "text": "每一级台阶都不长青苔——因为每逢下雨之后，他都会用手，把台阶一级一级擦干，怕她滑。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch3_s2_l0": {
+    "file": "ch3_s2_l0.mp3",
+    "speaker": "徐朝清",
+    "text": "小伙子，你凿了多少级？",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": -3
+    },
+    "char_id": "xu_old",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s2_l1": {
+    "file": "ch3_s2_l1.mp3",
+    "speaker": "刘国江",
+    "text": "六千多吧。没数过。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "audiobook_male_1",
+      "speed": 0.85,
+      "pitch": -3
+    },
+    "char_id": "liu_old",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s2_l2": {
+    "file": "ch3_s2_l2.mp3",
+    "speaker": "徐朝清",
+    "text": "你凿了一辈子。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": -3
+    },
+    "char_id": "xu_old",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s2_l3": {
+    "file": "ch3_s2_l3.mp3",
+    "speaker": "刘国江",
+    "text": "值得。你每走一级，我就觉得，我把你接住了。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "audiobook_male_1",
+      "speed": 0.85,
+      "pitch": -3
+    },
+    "char_id": "liu_old",
+    "narration_kind": "dialogue"
+  },
+  "ch3_s2_l4": {
+    "file": "ch3_s2_l4.mp3",
+    "speaker": "徐朝清",
+    "text": "他凿了一辈子，也守了我一辈子。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.82,
+      "pitch": -4
+    },
+    "emotion": "inner",
+    "emotion_voice": "calm",
+    "char_id": "xu_old",
+    "narration_kind": "dialogue"
+  },
+  "ch3_trans": {
+    "file": "ch3_trans.mp3",
+    "speaker": "",
+    "text": "有些爱，是用一辈子凿出来的。而有些爱，是替你把看不见的世界，讲给你听。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.88,
+      "pitch": 0
+    },
+    "narration_kind": "transition"
+  },
+  "ch4_s0_l0": {
+    "file": "ch4_s0_l0.mp3",
+    "speaker": "",
+    "text": "2013年，一场突如其来的眼疾，慢慢吞噬了她眼前的光。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch4_s0_l1": {
+    "file": "ch4_s0_l1.mp3",
+    "speaker": "",
+    "text": "为了治病，他从青岛到北京，花了四十多万，搭上全部家底，还四处举债。最后，她的眼睛彻底失去了光感。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch4_s0_l2": {
+    "file": "ch4_s0_l2.mp3",
+    "speaker": "",
+    "text": "得知消息时，正值年关。一家人包着饺子，谁都没说话。他默默落了泪。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch4_s0_l3": {
+    "file": "ch4_s0_l3.mp3",
+    "speaker": "李居鑫",
+    "text": "不管走到哪，我都带着你。咱俩一辈子不分开。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.96,
+      "pitch": 0
+    },
+    "char_id": "li_juxin",
+    "narration_kind": "dialogue"
+  },
+  "ch4_s0_l4": {
+    "file": "ch4_s0_l4.mp3",
+    "speaker": "",
+    "text": "为了让她适应，家里物品的位置，从此再也没动过。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch4_s0_l5": {
+    "file": "ch4_s0_l5.mp3",
+    "speaker": "",
+    "text": "她开始学着做饭。从频繁被烫伤、用错食材，到后来能井井有条地切菜、炒菜，甚至包饺子。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch4_s0_l6": {
+    "file": "ch4_s0_l6.mp3",
+    "speaker": "李居鑫",
+    "text": "她第一次把饺子端上桌，一个都没破。我夹起一个，眼泪差点掉进碗里。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.96,
+      "pitch": 0
+    },
+    "char_id": "li_juxin",
+    "narration_kind": "dialogue"
+  },
+  "ch4_s0_l7": {
+    "file": "ch4_s0_l7.mp3",
+    "speaker": "李居鑫",
+    "text": "她心里的苦，比我多十倍百倍。我能做的，就是陪着她，护着她，多给她打气。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.96,
+      "pitch": 0
+    },
+    "char_id": "li_juxin",
+    "narration_kind": "dialogue"
+  },
+  "ch4_s0_l8": {
+    "file": "ch4_s0_l8.mp3",
+    "speaker": "",
+    "text": "2020年，日子渐渐稳定。他做了一个决定——加入蓝天救援队。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch4_s0_l9": {
+    "file": "ch4_s0_l9.mp3",
+    "speaker": "李居鑫",
+    "text": "当初最绝望的时候，是陌生人拉了我们一把。现在，轮到我拉别人了。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.96,
+      "pitch": 0
+    },
+    "char_id": "li_juxin",
+    "narration_kind": "dialogue"
+  },
+  "ch4_s0_l10": {
+    "file": "ch4_s0_l10.mp3",
+    "speaker": "",
+    "text": "闲暇时，他会牵着她的手去公园散步，给她描绘花开的模样。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch4_s0_l11": {
+    "file": "ch4_s0_l11.mp3",
+    "speaker": "",
+    "text": "“无论走到哪，我都是你的眼睛。”",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch4_s0_c0_l0": {
+    "file": "ch4_s0_c0_l0.mp3",
+    "speaker": "张锡英",
+    "text": "去吧。当初别人拉了我们，现在该我们拉别人了。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.94,
+      "pitch": 0
+    },
+    "char_id": "zhang_xiying",
+    "narration_kind": "dialogue"
+  },
+  "ch4_s0_c0_l1": {
+    "file": "ch4_s0_c0_l1.mp3",
+    "speaker": "李居鑫",
+    "text": "有你在家，我在外面再累，心里也踏实。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.96,
+      "pitch": 0
+    },
+    "char_id": "li_juxin",
+    "narration_kind": "dialogue"
+  },
+  "ch4_s0_c1_l0": {
+    "file": "ch4_s0_c1_l0.mp3",
+    "speaker": "张锡英",
+    "text": "救人归救人，你要平平安安回来。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.94,
+      "pitch": 0
+    },
+    "char_id": "zhang_xiying",
+    "narration_kind": "dialogue"
+  },
+  "ch4_s0_c1_l1": {
+    "file": "ch4_s0_c1_l1.mp3",
+    "speaker": "李居鑫",
+    "text": "放心。我这条命，还要留着给你当眼睛。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-jingying",
+      "speed": 0.96,
+      "pitch": 0
+    },
+    "char_id": "li_juxin",
+    "narration_kind": "dialogue"
+  },
+  "ch4_trans": {
+    "file": "ch4_trans.mp3",
+    "speaker": "",
+    "text": "有些爱，是替你看世界。而有些爱，是明知道日子难，也愿意一起过。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.88,
+      "pitch": 0
+    },
+    "narration_kind": "transition"
+  },
+  "ch5_s0_l0": {
+    "file": "ch5_s0_l0.mp3",
+    "speaker": "",
+    "text": "十六年前，定陶吴河村的王聪，刚满五十五岁。妻子走了三年，他独自守着空荡荡的老屋。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch5_s0_l1": {
+    "file": "ch5_s0_l1.mp3",
+    "speaker": "",
+    "text": "儿女劝他找个人作伴。他学着上网，在屏幕那头，认识了一个网名叫“可怜女人”的网友。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch5_s0_l2": {
+    "file": "ch5_s0_l2.mp3",
+    "speaker": "",
+    "text": "她是贵州长顺县的李翠花。早年丧夫，独自拉扯一儿一女。她做过宫颈癌手术，总怕自己哪天就走了。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch5_s0_l3": {
+    "file": "ch5_s0_l3.mp3",
+    "speaker": "王聪",
+    "text": "妹子，咱俩都是苦命人，不妨在一起过吧。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "audiobook_male_1",
+      "speed": 0.86,
+      "pitch": -2
+    },
+    "char_id": "wang_cong",
+    "narration_kind": "dialogue"
+  },
+  "ch5_s0_l4": {
+    "file": "ch5_s0_l4.mp3",
+    "speaker": "李翠花",
+    "text": "哥呀，不行。我做过手术，不知哪天就走了，不能连累你。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.85,
+      "pitch": -2
+    },
+    "char_id": "li_cuihua",
+    "narration_kind": "dialogue"
+  },
+  "ch5_s0_l5": {
+    "file": "ch5_s0_l5.mp3",
+    "speaker": "王聪",
+    "text": "没事的妹子，我不怕。能照顾你一天，我就好好疼你一天。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "audiobook_male_1",
+      "speed": 0.86,
+      "pitch": -2
+    },
+    "char_id": "wang_cong",
+    "narration_kind": "dialogue"
+  },
+  "ch5_s0_l6": {
+    "file": "ch5_s0_l6.mp3",
+    "speaker": "",
+    "text": "聊天一年后，他收拾简单的行囊，从菏泽登上火车，几经转车，走进了贵州那个偏僻的小山村。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch5_s0_l7": {
+    "file": "ch5_s0_l7.mp3",
+    "speaker": "",
+    "text": "那张菏泽到贵州的火车票，他一直揣在怀里，票根都磨得起毛了。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch5_s0_l8": {
+    "file": "ch5_s0_l8.mp3",
+    "speaker": "",
+    "text": "这是他们第一次见面。没有陌生，没有隔阂。他牵着她的手，把她娶回了吴河村。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch5_s0_c0_l0": {
+    "file": "ch5_s0_c0_l0.mp3",
+    "speaker": "王聪",
+    "text": "我来了。往后，我照顾你。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "audiobook_male_1",
+      "speed": 0.86,
+      "pitch": -2
+    },
+    "char_id": "wang_cong",
+    "narration_kind": "dialogue"
+  },
+  "ch5_s0_c0_l1": {
+    "file": "ch5_s0_c0_l1.mp3",
+    "speaker": "李翠花",
+    "text": "哥……你真来了。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.85,
+      "pitch": -2
+    },
+    "char_id": "li_cuihua",
+    "narration_kind": "dialogue"
+  },
+  "ch5_s0_c1_l0": {
+    "file": "ch5_s0_c1_l0.mp3",
+    "speaker": "王聪",
+    "text": "家里没啥值钱的，就带了这个。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "audiobook_male_1",
+      "speed": 0.86,
+      "pitch": -2
+    },
+    "char_id": "wang_cong",
+    "narration_kind": "dialogue"
+  },
+  "ch5_s0_c1_l1": {
+    "file": "ch5_s0_c1_l1.mp3",
+    "speaker": "李翠花",
+    "text": "人来了，比什么都好。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.85,
+      "pitch": -2
+    },
+    "char_id": "li_cuihua",
+    "narration_kind": "dialogue"
+  },
+  "ch5_trans": {
+    "file": "ch5_trans.mp3",
+    "speaker": "",
+    "text": "有些爱，是千里奔赴。而有些爱，是两个在风雨里长大的孩子，在山里互相取暖。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.88,
+      "pitch": 0
+    },
+    "narration_kind": "transition"
+  },
+  "ch6_s0_l0": {
+    "file": "ch6_s0_l0.mp3",
+    "speaker": "",
+    "text": "两个都是孤儿。她十七岁失去最后一位亲人，靠着救助和好心人的资助，读完了师范。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch6_s0_l1": {
+    "file": "ch6_s0_l1.mp3",
+    "speaker": "",
+    "text": "毕业填志愿时，她没选家乡的县城，反而勾了最偏远的山区村小。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch6_s0_l2": {
+    "file": "ch6_s0_l2.mp3",
+    "speaker": "",
+    "text": "他比她早到两年。父母在他十岁时意外离世，是村里的老人凑钱供他读书。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch6_s0_l3": {
+    "file": "ch6_s0_l3.mp3",
+    "speaker": "",
+    "text": "村小只有三间教室，四个年级挤在一起。早上五点半，两人轮流起来烧锅炉，给孩子们烧热水。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch6_s0_l4": {
+    "file": "ch6_s0_l4.mp3",
+    "speaker": "",
+    "text": "不是没人劝他们离开。只是每次看到孩子们拉衣角问“老师你们会不会走”，就都留下了。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch6_s0_l5": {
+    "file": "ch6_s0_l5.mp3",
+    "speaker": "陈默",
+    "text": "我把攒了半年的工资给你。想给孩子们换新课桌。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-qingse",
+      "speed": 0.98,
+      "pitch": 0
+    },
+    "char_id": "chen_mo",
+    "narration_kind": "dialogue"
+  },
+  "ch6_s0_l6": {
+    "file": "ch6_s0_l6.mp3",
+    "speaker": "林晓",
+    "text": "……好。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-tianmei",
+      "speed": 1.0,
+      "pitch": 0
+    },
+    "char_id": "lin_xiao",
+    "narration_kind": "dialogue"
+  },
+  "ch6_s0_l7": {
+    "file": "ch6_s0_l7.mp3",
+    "speaker": "",
+    "text": "新课桌到的那天，孩子们摸了一遍又一遍，把脸贴在桌面上，凉凉的，却很新。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch6_s0_l8": {
+    "file": "ch6_s0_l8.mp3",
+    "speaker": "",
+    "text": "婚礼办在村小的操场上。孩子们用彩纸折了花，贴在教室墙上。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch6_s0_l9": {
+    "file": "ch6_s0_l9.mp3",
+    "speaker": "",
+    "text": "校长当证婚人，念了一段最朴素的祝词。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch6_s0_l10": {
+    "file": "ch6_s0_l10.mp3",
+    "speaker": "",
+    "text": "没有彩礼，没有豪车，连双方的亲人都不在场。可她穿着绣着凤凰的红嫁衣，笑得比谁都灿烂。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch6_s0_c0_l0": {
+    "file": "ch6_s0_c0_l0.mp3",
+    "speaker": "林晓",
+    "text": "老师不走。老师就在这里，看着你们长大。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-tianmei",
+      "speed": 1.0,
+      "pitch": 0
+    },
+    "char_id": "lin_xiao",
+    "narration_kind": "dialogue"
+  },
+  "ch6_s0_c0_l1": {
+    "file": "ch6_s0_c0_l1.mp3",
+    "speaker": "",
+    "text": "孩子们围过来，把折的彩纸花，一朵一朵别在她衣襟上。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch6_s0_c1_l0": {
+    "file": "ch6_s0_c1_l0.mp3",
+    "speaker": "陈默",
+    "text": "对。这里就是我们的家，也是你们的家。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "male-qn-qingse",
+      "speed": 0.98,
+      "pitch": 0
+    },
+    "char_id": "chen_mo",
+    "narration_kind": "dialogue"
+  },
+  "ch6_s0_c1_l1": {
+    "file": "ch6_s0_c1_l1.mp3",
+    "speaker": "",
+    "text": "窗外的风，把墙上的彩纸花吹得沙沙响。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch6_trans": {
+    "file": "ch6_trans.mp3",
+    "speaker": "",
+    "text": "有些爱，是两个孤独的人互相照亮。而有些爱，来自一个素不相识的陌生人。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.88,
+      "pitch": 0
+    },
+    "narration_kind": "transition"
+  },
+  "ch7_s0_l0": {
+    "file": "ch7_s0_l0.mp3",
+    "speaker": "",
+    "text": "浙江舟山，定海的老街，海风一年到头都是咸的。72岁的柯美娥坐在门口，看84岁的丈夫黄达庆推着一把旧轮椅，从巷子那头慢慢走来。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch7_s0_l1": {
+    "file": "ch7_s0_l1.mp3",
+    "speaker": "",
+    "text": "44年前，她28岁，他40岁，经人介绍认识。第一次见面，他话不多，只是认真地看着她。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch7_s0_l2": {
+    "file": "ch7_s0_l2.mp3",
+    "speaker": "",
+    "text": "介绍人早就说过：她3岁那年患了小儿麻痹症，落下脚上的残疾。他听了，只是摆摆手。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch7_s0_l3": {
+    "file": "ch7_s0_l3.mp3",
+    "speaker": "黄达庆",
+    "text": "只要人好就好。脚不方便，不影响过日子。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "audiobook_male_1",
+      "speed": 0.85,
+      "pitch": -3
+    },
+    "char_id": "huang_daqing",
+    "narration_kind": "dialogue"
+  },
+  "ch7_s0_l4": {
+    "file": "ch7_s0_l4.mp3",
+    "speaker": "柯美娥",
+    "text": "我心里明白，自己这样的条件，选择本就不多。心想：赌一把吧。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.82,
+      "pitch": -4
+    },
+    "emotion": "inner",
+    "emotion_voice": "calm",
+    "char_id": "ke_meie",
+    "narration_kind": "dialogue"
+  },
+  "ch7_s0_l5": {
+    "file": "ch7_s0_l5.mp3",
+    "speaker": "",
+    "text": "家里人都反对，说他脾气急，怕她嫁过去受委屈。她偏不听。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch7_s0_l6": {
+    "file": "ch7_s0_l6.mp3",
+    "speaker": "柯美娥",
+    "text": "多相处也没什么好相处的。我就看中他真诚、踏实。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.85,
+      "pitch": -3
+    },
+    "char_id": "ke_meie",
+    "narration_kind": "dialogue"
+  },
+  "ch7_s0_c0_l0": {
+    "file": "ch7_s0_c0_l0.mp3",
+    "speaker": "柯美娥",
+    "text": "这日子，是我们自己的。好不好，我们心里有数。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.85,
+      "pitch": -3
+    },
+    "char_id": "ke_meie",
+    "narration_kind": "dialogue"
+  },
+  "ch7_s0_c0_l1": {
+    "file": "ch7_s0_c0_l1.mp3",
+    "speaker": "黄达庆",
+    "text": "对。别人说什么，都不作数。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "audiobook_male_1",
+      "speed": 0.85,
+      "pitch": -3
+    },
+    "char_id": "huang_daqing",
+    "narration_kind": "dialogue"
+  },
+  "ch7_s0_c1_l0": {
+    "file": "ch7_s0_c1_l0.mp3",
+    "speaker": "",
+    "text": "她没说什么，只是把手放进他的掌心。他的手很粗，却很稳。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch7_s0_c1_l1": {
+    "file": "ch7_s0_c1_l1.mp3",
+    "speaker": "黄达庆",
+    "text": "走，回家。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "audiobook_male_1",
+      "speed": 0.85,
+      "pitch": -3
+    },
+    "char_id": "huang_daqing",
+    "narration_kind": "dialogue"
+  },
+  "ch7_s1_l0": {
+    "file": "ch7_s1_l0.mp3",
+    "speaker": "",
+    "text": "刚结婚那会儿，他们住在卫海路一间旧土地庙改的房子里，连卫生设备都没有。他每天天不亮就起来，出去倒马桶。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch7_s1_l1": {
+    "file": "ch7_s1_l1.mp3",
+    "speaker": "",
+    "text": "他白天在环卫所扫街，晚上回来，手里的活还是停不下来。扫地、拖地、洗洗擦擦。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch7_s1_l2": {
+    "file": "ch7_s1_l2.mp3",
+    "speaker": "黄达庆",
+    "text": "你脚不方便，坐着歇歇就好。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "audiobook_male_1",
+      "speed": 0.85,
+      "pitch": -3
+    },
+    "char_id": "huang_daqing",
+    "narration_kind": "dialogue"
+  },
+  "ch7_s1_l3": {
+    "file": "ch7_s1_l3.mp3",
+    "speaker": "",
+    "text": "别人家都是女人缝被子。他家倒过来——他缝的针脚，比她还细密。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch7_s1_l4": {
+    "file": "ch7_s1_l4.mp3",
+    "speaker": "柯美娥",
+    "text": "他说，我是他的脑，他是我的脚。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.83,
+      "pitch": -3
+    },
+    "emotion": "tender",
+    "emotion_voice": "calm",
+    "char_id": "ke_meie",
+    "narration_kind": "dialogue"
+  },
+  "ch7_s1_l5": {
+    "file": "ch7_s1_l5.mp3",
+    "speaker": "",
+    "text": "她在露亭宾馆边上摆了个小摊。门板拆下来，就是摊位，卖些针头线脑和日用百货。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch7_s1_l6": {
+    "file": "ch7_s1_l6.mp3",
+    "speaker": "柯美娥",
+    "text": "那时候学徒工一个月才十六块，我摆摆摊，一个月能挣几十块。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-yujie",
+      "speed": 0.85,
+      "pitch": -3
+    },
+    "char_id": "ke_meie",
+    "narration_kind": "dialogue"
+  },
+  "ch7_s1_l7": {
+    "file": "ch7_s1_l7.mp3",
+    "speaker": "",
+    "text": "他下了班，就回来帮她收摊、理货。一个扫街，一个摆摊，日子虽清苦，却热气腾腾。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch7_s1_l8": {
+    "file": "ch7_s1_l8.mp3",
+    "speaker": "",
+    "text": "1988年，他们搬进了顾家桥新村的新楼房，摆摊的日子才算告一段落。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.95,
+      "pitch": 0
+    },
+    "narration_kind": "normal"
+  },
+  "ch7_trans": {
+    "file": "ch7_trans.mp3",
+    "speaker": "",
+    "text": "—— 8 个故事，8 种爱的模样。它们都不是编的，都来自真实的人间。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.88,
+      "pitch": 0
+    },
+    "narration_kind": "transition"
+  },
+  "finale_0": {
+    "file": "finale_0.mp3",
+    "speaker": "",
+    "text": "这8个故事，8种爱的模样——",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale_1": {
+    "file": "finale_1.mp3",
+    "speaker": "",
+    "text": "有一句“我扶你一下”开始的搭伙，",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale_2": {
+    "file": "finale_2.mp3",
+    "speaker": "",
+    "text": "有写了半个世纪的情书，",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale_3": {
+    "file": "finale_3.mp3",
+    "speaker": "",
+    "text": "有三十七年没有血缘的父子，",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale_4": {
+    "file": "finale_4.mp3",
+    "speaker": "",
+    "text": "有6208级用凿子凿出的台阶，",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale_5": {
+    "file": "finale_5.mp3",
+    "speaker": "",
+    "text": "有“我是你的眼睛”的相守，",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale_6": {
+    "file": "finale_6.mp3",
+    "speaker": "",
+    "text": "有千里之外的一句“我不怕”，",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale_7": {
+    "file": "finale_7.mp3",
+    "speaker": "",
+    "text": "有在大山里互相取暖的两个孤儿，",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale_8": {
+    "file": "finale_8.mp3",
+    "speaker": "",
+    "text": "还有海边老街上一句“我是他的脑，他是我的脚”。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale_10": {
+    "file": "finale_10.mp3",
+    "speaker": "",
+    "text": "爱，从来不止一种形式。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale2_0": {
+    "file": "finale2_0.mp3",
+    "speaker": "",
+    "text": "爱没有标准答案。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale2_1": {
+    "file": "finale2_1.mp3",
+    "speaker": "",
+    "text": "它可以是一句“我扶你一下”、一封信、",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale2_2": {
+    "file": "finale2_2.mp3",
+    "speaker": "",
+    "text": "一句承诺、一级台阶、",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale2_3": {
+    "file": "finale2_3.mp3",
+    "speaker": "",
+    "text": "一双眼睛、一张火车票、",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale2_4": {
+    "file": "finale2_4.mp3",
+    "speaker": "",
+    "text": "一场没有亲人在场的婚礼、",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale2_5": {
+    "file": "finale2_5.mp3",
+    "speaker": "",
+    "text": "一副“我是他的脑，他是我的脚”的轮椅。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale2_7": {
+    "file": "finale2_7.mp3",
+    "speaker": "",
+    "text": "它们不惊天动地，",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale2_8": {
+    "file": "finale2_8.mp3",
+    "speaker": "",
+    "text": "却都是普通人用一生写下的，",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "finale2_9": {
+    "file": "finale2_9.mp3",
+    "speaker": "",
+    "text": "最动人的那个字。",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  },
+  "thanks_0": {
+    "file": "thanks_0.mp3",
+    "speaker": "",
+    "text": "谢谢每一个愿意相信爱的人。，谢谢那些没说出口的善意，，谢谢那些跨越千里的等待，，谢谢那些没有血缘的牵挂，，谢谢那些用一辈子证明的承诺。，故事里的人，大多已经老去，，有的已经离开了。，但他们写下的那个字，会一直在。，愿你的人生里，，也能遇见属于你的那一种爱。，——END——",
+    "engine": "minimax",
+    "voice": {
+      "voice_id": "female-chengshu",
+      "speed": 0.85,
+      "pitch": 0
+    },
+    "narration_kind": "finale"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "appId": "com.love101.game",
+  "appName": "第101种理由",
+  "webDir": "apk_dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

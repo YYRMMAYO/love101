@@ -1,0 +1,202 @@
+{
+ "summit": {
+  "expect": "mountain summit at sunset, two elderly figures sitting close holding hands from behind, golden sky, cliff and valley below",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_summit_0.jpg",
+    "verdict": "1) 画面内容符合描述：两位老人坐在山顶，背对观众，手牵手，夕阳西下，天空呈金黄色，下方可见悬崖与山谷。整体构图与描述一致。\n\n2) 没有文字水印/logo/签名/乱码文字。\n\n3) 人物无畸形、多指或扭曲现象，姿态自然，比例协调。\n\n4) 画质清晰，风格统一，为典型的动画风格插画，色彩柔和，光影处理细腻，适合用于恋爱叙事游戏背景。\n\n可用。画面内容准确、无瑕疵、风格统一，符合使用要求。"
+   }
+  ],
+  "verdict": "1) 画面内容符合描述：两位老人坐在山顶，背对观众，手牵手，夕阳西下，天空呈金黄色，下方可见悬崖与山谷。整体构图与描述一致。\n\n2) 没有文字水印/logo/签名/乱码文字。\n\n3) 人物无畸形、多指或扭曲现象，姿态自然，比例协调。\n\n4) 画质清晰，风格统一，为典型的动画风格插画，色彩柔和，光影处理细腻，适合用于恋爱叙事游戏背景。\n\n可用。画面内容准确、无瑕疵、风格统一，符合使用要求。"
+ },
+ "citynight": {
+  "expect": "night city street at a subway station entrance in China, warm neon signs, metro entrance with stairs and station sign, light rain reflections, cozy street vendors in distance",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_citynight_0.jpg",
+    "verdict": "1) 画面内容符合“night city street at a subway station entrance in China, warm neon signs, metro entrance with stairs and station sign, light rain reflections, cozy street vendors in distance”：  \n- 场景为夜晚的城市街道，位于地铁站入口处，具有典型的中国城市风格（如中文招牌、建筑结构）。  \n- 暖色调的霓虹灯牌（红色为主）在两侧店铺上亮起，营造出温暖氛围。  \n- 地铁入口有台阶和上方的站名标识牌，清晰可见“壹乙仕街駅”等字样（虽非真实中文，但符合虚构设定）。  \n- 地面有轻微反光，暗示细雨或湿润环境，符合“light rain reflections”。  \n- 远处可见明亮的商店橱窗，隐约有摊位或小贩轮廓，符合“cozy street vendors in distance”的描述。  \n\n2) 有无文字水印/logo/签名/乱码文字：  \n**没有**。画面中未发现明显的水印、logo、签名或乱码文字。所有文字均为场景内设计元素（如招牌、站名），属于艺术设定的一部分，非附加标记。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n画面远处楼梯上有两个人物剪影，背对观众站立。由于距离较远且为剪影，无法分辨具体肢体细节，但整体比例正常，无明显畸形、多指或扭曲现象。\n\n4) 画质与风格是否统一可用：  \n画质高，光影处理细腻，色彩协调，氛围感强。整体风格统一，具有日式动画与赛博朋克融合的视觉特征，适合用于恋爱叙事游戏背景。构图平衡，细节丰富但不杂乱，符合高质量插画标准。\n\n5) 可用  \n原因：画面内容完全符合设定要求，无水印或异常文字，人物无畸形，画质与风格统一，适合作为恋爱叙事游戏的背景插画。"
+   }
+  ],
+  "verdict": "1) 画面内容符合“night city street at a subway station entrance in China, warm neon signs, metro entrance with stairs and station sign, light rain reflections, cozy street vendors in distance”：  \n- 场景为夜晚的城市街道，位于地铁站入口处，具有典型的中国城市风格（如中文招牌、建筑结构）。  \n- 暖色调的霓虹灯牌（红色为主）在两侧店铺上亮起，营造出温暖氛围。  \n- 地铁入口有台阶和上方的站名标识牌，清晰可见“壹乙仕街駅”等字样（虽非真实中文，但符合虚构设定）。  \n- 地面有轻微反光，暗示细雨或湿润环境，符合“light rain reflections”。  \n- 远处可见明亮的商店橱窗，隐约有摊位或小贩轮廓，符合“cozy street vendors in distance”的描述。  \n\n2) 有无文字水印/logo/签名/乱码文字：  \n**没有**。画面中未发现明显的水印、logo、签名或乱码文字。所有文字均为场景内设计元素（如招牌、站名），属于艺术设定的一部分，非附加标记。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n画面远处楼梯上有两个人物剪影，背对观众站立。由于距离较远且为剪影，无法分辨具体肢体细节，但整体比例正常，无明显畸形、多指或扭曲现象。\n\n4) 画质与风格是否统一可用：  \n画质高，光影处理细腻，色彩协调，氛围感强。整体风格统一，具有日式动画与赛博朋克融合的视觉特征，适合用于恋爱叙事游戏背景。构图平衡，细节丰富但不杂乱，符合高质量插画标准。\n\n5) 可用  \n原因：画面内容完全符合设定要求，无水印或异常文字，人物无畸形，画质与风格统一，适合作为恋爱叙事游戏的背景插画。"
+ },
+ "classroom": {
+  "expect": "humble rural village primary school classroom, wooden desks, worn green walls, blackboard without text, sunlight through windows, simple and rough but warm",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_classroom_0.jpg",
+    "verdict": "1) 画面内容符合“humble rural village primary school classroom, wooden desks, worn green walls, blackboard without text, sunlight through windows, simple and rough but warm”。教室内部陈设简朴，木质桌椅排列整齐，墙壁呈老旧的绿色，黑板无任何文字，阳光从左侧窗户斜射入内，形成温暖的光影效果，整体氛围质朴而温馨，符合乡村小学的设定。\n\n2) 没有文字水印/logo/签名/乱码文字。\n\n3) 画面中无人物出现，因此不存在畸形、多指或扭曲问题。\n\n4) 画质清晰，风格统一，为典型的日式动画风格（Anime-style），色彩柔和，光影处理细腻，具有良好的视觉表现力和氛围营造能力，适合用作恋爱叙事游戏的背景插画。\n\n可用。"
+   }
+  ],
+  "verdict": "1) 画面内容符合“humble rural village primary school classroom, wooden desks, worn green walls, blackboard without text, sunlight through windows, simple and rough but warm”。教室内部陈设简朴，木质桌椅排列整齐，墙壁呈老旧的绿色，黑板无任何文字，阳光从左侧窗户斜射入内，形成温暖的光影效果，整体氛围质朴而温馨，符合乡村小学的设定。\n\n2) 没有文字水印/logo/签名/乱码文字。\n\n3) 画面中无人物出现，因此不存在畸形、多指或扭曲问题。\n\n4) 画质清晰，风格统一，为典型的日式动画风格（Anime-style），色彩柔和，光影处理细腻，具有良好的视觉表现力和氛围营造能力，适合用作恋爱叙事游戏的背景插画。\n\n可用。"
+ },
+ "park": {
+  "expect": "romantic couple holding hands walking in a spring park, cherry blossom trees, warm golden sunlight, from behind, tender atmosphere",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_park_0.jpg",
+    "verdict": "1) 画面内容符合描述：一对情侣手牵手走在春天的公园小路上，两旁是盛开的樱花树，阳光温暖柔和，呈金黄色调，视角从背后拍摄，整体氛围温馨浪漫，符合“romantic couple holding hands walking in a spring park, cherry blossom trees, warm golden sunlight, from behind, tender atmosphere”的要求。\n\n2) 有文字水印/签名。位置在左下角，白色小字，内容为“@小鹿在路上”，属于作者签名或水印。\n\n3) 人物无畸形、多指或扭曲现象。男女主角比例协调，姿态自然，手部细节正常，无明显绘画错误。\n\n4) 画质清晰，风格统一，具有日系动漫风格，色彩柔和，光影处理细腻，背景虚化自然，整体视觉效果和谐，适合用作恋爱叙事游戏的背景插画。\n\n5) 可用。虽然存在左下角的水印，但属于常见作者署名，不影响主要视觉内容，且未遮挡关键元素，可接受用于游戏背景。"
+   },
+   {
+    "provider": "minimax",
+    "file": "_cand_park_1.jpg",
+    "verdict": "1) 画面内容符合描述：一对情侣手牵手站在樱花盛开的公园中，周围是粉红色的樱花树，阳光温暖柔和，呈现出金色的光辉，整体氛围温馨浪漫。虽然视角并非完全“从背后”，而是略微侧后方，但主体仍处于背对观众的构图，营造出含蓄而深情的氛围，符合“tender atmosphere”的要求。\n\n2) 没有文字水印/logo/签名/乱码文字。\n\n3) 人物无畸形、多指或扭曲现象。男女角色比例协调，动作自然，手部连接合理，无异常。\n\n4) 画质清晰，色彩柔和，风格统一，具有典型的日式动画插画风格，光影处理细腻，樱花飘落与光晕效果增强了浪漫感，整体视觉和谐，适合用作恋爱叙事游戏背景。\n\n可用。画面符合主题要求，无瑕疵，风格统一且富有情感表达，适合作为游戏背景使用。"
+   }
+  ],
+  "verdict": "1) 画面内容符合描述：一对情侣手牵手站在樱花盛开的公园中，周围是粉红色的樱花树，阳光温暖柔和，呈现出金色的光辉，整体氛围温馨浪漫。虽然视角并非完全“从背后”，而是略微侧后方，但主体仍处于背对观众的构图，营造出含蓄而深情的氛围，符合“tender atmosphere”的要求。\n\n2) 没有文字水印/logo/签名/乱码文字。\n\n3) 人物无畸形、多指或扭曲现象。男女角色比例协调，动作自然，手部连接合理，无异常。\n\n4) 画质清晰，色彩柔和，风格统一，具有典型的日式动画插画风格，光影处理细腻，樱花飘落与光晕效果增强了浪漫感，整体视觉和谐，适合用作恋爱叙事游戏背景。\n\n可用。画面符合主题要求，无瑕疵，风格统一且富有情感表达，适合作为游戏背景使用。"
+ },
+ "hospital": {
+  "expect": "clean hospital ward room, single bed, bedside table, big window with ordinary city view and sunlight, quiet and calm, no people",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_hospital_0.jpg",
+    "verdict": "1) 画面内容符合“clean hospital ward room, single bed, bedside table, big window with ordinary city view and sunlight, quiet and calm, no people”：  \n- 房间整洁，为典型的医院病房环境；  \n- 有一张单人病床，床头和床尾结构清晰；  \n- 床边有一个带轮子的床头柜（bedside table）；  \n- 大窗户占据墙面中央，窗外是普通城市景观，包括建筑与绿树，阳光从窗外照入，营造出宁静平和的氛围；  \n- 画面中无任何人物。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n没有。画面中未发现任何文字、水印、logo、签名或乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n无。画面中无任何人物，因此不存在此类问题。\n\n4) 画质与风格是否统一可用：  \n画质清晰，色彩柔和，光影自然，整体风格为日系动漫风格，线条流畅，色调协调，符合恋爱叙事游戏背景插画的需求，风格统一且具有良好的视觉表现力。\n\n5) 可用  \n原因：画面内容完全符合要求，无文字水印，无人物畸形问题，画质与风格统一，适合作为恋爱叙事游戏的背景插画。"
+   }
+  ],
+  "verdict": "1) 画面内容符合“clean hospital ward room, single bed, bedside table, big window with ordinary city view and sunlight, quiet and calm, no people”：  \n- 房间整洁，为典型的医院病房环境；  \n- 有一张单人病床，床头和床尾结构清晰；  \n- 床边有一个带轮子的床头柜（bedside table）；  \n- 大窗户占据墙面中央，窗外是普通城市景观，包括建筑与绿树，阳光从窗外照入，营造出宁静平和的氛围；  \n- 画面中无任何人物。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n没有。画面中未发现任何文字、水印、logo、签名或乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n无。画面中无任何人物，因此不存在此类问题。\n\n4) 画质与风格是否统一可用：  \n画质清晰，色彩柔和，光影自然，整体风格为日系动漫风格，线条流畅，色调协调，符合恋爱叙事游戏背景插画的需求，风格统一且具有良好的视觉表现力。\n\n5) 可用  \n原因：画面内容完全符合要求，无文字水印，无人物畸形问题，画质与风格统一，适合作为恋爱叙事游戏的背景插画。"
+ },
+ "forest": {
+  "expect": "dense deep mountain forest, ancient trees, mist, mossy stones, faint trail, mysterious and green",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_forest_0.jpg",
+    "verdict": "1) 画面内容符合“dense deep mountain forest, ancient trees, mist, mossy stones, faint trail, mysterious and green”：  \n- 森林茂密，树木高大古老，枝干盘曲，树冠浓密；  \n- 空气中有浓厚的雾气弥漫，营造出深邃神秘氛围；  \n- 岩石表面覆盖着青苔，细节丰富；  \n- 中央有一条隐约可见的小径，蜿蜒向前，被雾气笼罩；  \n- 整体色调以绿色为主，光影柔和，充满神秘感。  \n✅ 符合描述。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n- **有**。  \n- 左侧边缘有竖排绿色文字“方性虚小痕”，疑似作者签名或水印；  \n- 右上角有竖排绿色文字“尾音子·壹”，可能是系列名称或署名。  \n⚠️ 位置：左侧中部偏下、右上角。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n- 画面中**无任何人物**。  \n✅ 无问题。\n\n4) 画质与风格是否统一可用：  \n- 画质清晰，细节丰富，光影处理细腻，色彩协调；  \n- 风格为典型的东方幻想风格，具有动画或游戏背景的质感，适合恋爱叙事游戏使用；  \n- 整体氛围统一，无明显瑕疵或风格断裂。  \n✅ 统一且高质量。\n\n5) 最后一行结论：  \n**需重绘**。原因：画面中存在明显的文字水印（“方性虚小痕”和“尾音子·壹”），属于版权标识或作者署名，在商业用途（如恋爱叙事游戏背景）中可能引发版权争议或影响视觉沉浸感，建议移除或替换为无文字版本。"
+   },
+   {
+    "provider": "qwen",
+    "file": "_cand_forest_1.jpg",
+    "verdict": "1) 画面内容符合“dense deep mountain forest, ancient trees, mist, mossy stones, faint trail, mysterious and green”：  \n- 森林茂密，高大古老的树木遍布画面，树干粗壮，枝叶繁盛，营造出深山密林的氛围。  \n- 空气中有明显的薄雾弥漫，增强了神秘感和深度。  \n- 岩石表面覆盖着厚厚的苔藓，颜色鲜绿，细节丰富。  \n- 中央有一条由石阶构成的蜿蜒小径，若隐若现，符合“faint trail”的描述。  \n- 整体色调以绿色为主，光影柔和，充满神秘与自然气息。  \n→ **符合要求**。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n→ **没有**。画面中未发现任何文字、水印、logo、签名或乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n→ **无人物**。画面中没有任何人物形象，因此不存在畸形或异常问题。\n\n4) 画质与风格是否统一可用：  \n- 画质清晰，色彩过渡自然，光影处理细腻，尤其是光线从树冠间透下的效果极具表现力。  \n- 风格为典型的幻想风格插画，具有动画电影般的质感，适合用于恋爱叙事游戏背景。  \n- 构图平衡，层次分明，视觉引导明确（路径引向远方），整体风格统一且专业。  \n→ **画质与风格统一，可用**。\n\n5) 最后一行结论必须只写\"可用\"或\"需重绘\"，并给出原因。  \n**可用**。画面内容完全符合设定要求，无文字干扰，无人物异常，画质精美且风格统一，适合作为恋爱叙事游戏的背景插画。"
+   }
+  ],
+  "verdict": "1) 画面内容符合“dense deep mountain forest, ancient trees, mist, mossy stones, faint trail, mysterious and green”：  \n- 森林茂密，高大古老的树木遍布画面，树干粗壮，枝叶繁盛，营造出深山密林的氛围。  \n- 空气中有明显的薄雾弥漫，增强了神秘感和深度。  \n- 岩石表面覆盖着厚厚的苔藓，颜色鲜绿，细节丰富。  \n- 中央有一条由石阶构成的蜿蜒小径，若隐若现，符合“faint trail”的描述。  \n- 整体色调以绿色为主，光影柔和，充满神秘与自然气息。  \n→ **符合要求**。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n→ **没有**。画面中未发现任何文字、水印、logo、签名或乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n→ **无人物**。画面中没有任何人物形象，因此不存在畸形或异常问题。\n\n4) 画质与风格是否统一可用：  \n- 画质清晰，色彩过渡自然，光影处理细腻，尤其是光线从树冠间透下的效果极具表现力。  \n- 风格为典型的幻想风格插画，具有动画电影般的质感，适合用于恋爱叙事游戏背景。  \n- 构图平衡，层次分明，视觉引导明确（路径引向远方），整体风格统一且专业。  \n→ **画质与风格统一，可用**。\n\n5) 最后一行结论必须只写\"可用\"或\"需重绘\"，并给出原因。  \n**可用**。画面内容完全符合设定要求，无文字干扰，无人物异常，画质精美且风格统一，适合作为恋爱叙事游戏的背景插画。"
+ },
+ "kitchen": {
+  "expect": "simple rural kitchen, wood-fired stove, vegetables and pots, warm steam, homely and warm, no people",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_kitchen_0.jpg",
+    "verdict": "1) 画面内容符合“simple rural kitchen, wood-fired stove, vegetables and pots, warm steam, homely and warm, no people”：  \n- 场景为简朴的乡村厨房，有木柴炉灶（可见燃烧的火焰），锅具（带盖铁锅、炒锅）和蔬菜（如南瓜、青菜等）摆放于台面，蒸汽从锅中升起，整体氛围温暖、质朴，无任何人物出现。符合描述。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n没有。画面中未发现任何文字水印、logo、签名或乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n无。画面中无任何人物。\n\n4) 画质与风格是否统一可用：  \n画质清晰，光影处理细腻，暖色调营造出温馨氛围，风格统一，具有电影级插画质感，适合用于恋爱叙事游戏背景。\n\n5) 可用。画面内容完全符合要求，无文字干扰，无人物异常，画质风格一致且高质量。"
+   }
+  ],
+  "verdict": "1) 画面内容符合“simple rural kitchen, wood-fired stove, vegetables and pots, warm steam, homely and warm, no people”：  \n- 场景为简朴的乡村厨房，有木柴炉灶（可见燃烧的火焰），锅具（带盖铁锅、炒锅）和蔬菜（如南瓜、青菜等）摆放于台面，蒸汽从锅中升起，整体氛围温暖、质朴，无任何人物出现。符合描述。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n没有。画面中未发现任何文字水印、logo、签名或乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n无。画面中无任何人物。\n\n4) 画质与风格是否统一可用：  \n画质清晰，光影处理细腻，暖色调营造出温馨氛围，风格统一，具有电影级插画质感，适合用于恋爱叙事游戏背景。\n\n5) 可用。画面内容完全符合要求，无文字干扰，无人物异常，画质风格一致且高质量。"
+ },
+ "livingroom": {
+  "expect": "old rural living room, wooden furniture, sofa with knitted blanket, family photos on wall, warm lamp light",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_livingroom_0.jpg",
+    "verdict": "1) 画面内容符合描述：场景为一个老旧乡村风格的客厅，有木质家具（桌子、椅子、沙发）、沙发上铺有针织毯子、墙上挂有多张家庭照片，暖色调的灯光来自吊灯和角落台灯，整体氛围温馨且符合设定。\n\n2) 有文字水印/签名。位于画面右下角，白色小字“万倍CTM 原八壹手”，属于乱码或艺术化签名类文字，位置在右下角。\n\n3) 人物无畸形、多指或扭曲现象。人物姿态自然，手指数量正常，身体比例协调，无明显绘画错误。\n\n4) 画质与风格统一，整体为日式动画风格，光影处理细腻，色调柔和，细节丰富（如木纹、织物纹理），视觉上协调一致，适合用于恋爱叙事游戏背景。\n\n5) 可用。虽然存在右下角的水印文字，但其尺寸较小且风格与画面融合较好，不影响主要视觉效果；人物无异常，整体画风统一，可直接用于游戏背景。"
+   },
+   {
+    "provider": "qwen",
+    "file": "_cand_livingroom_1.jpg",
+    "verdict": "1) 画面内容符合描述：这是一个老旧乡村风格的客厅，有木质家具（沙发、茶几）、沙发上覆盖着针织毛毯，墙上挂有多幅家庭照片，右侧有一盏发出温暖光线的落地灯，整体氛围温馨且符合设定。\n\n2) 没有文字水印/logo/签名/乱码文字。画面中未发现任何文字或标识。\n\n3) 画面中没有出现人物，因此不存在畸形、多指或扭曲问题。\n\n4) 画质清晰，光影处理细腻，暖色调统一，风格协调，具有浓厚的叙事感和怀旧氛围，适合用于恋爱叙事游戏背景。\n\n可用。画面内容完整符合设定，无文字干扰，无人物异常，画质与风格统一，适合作为游戏背景使用。"
+   }
+  ],
+  "verdict": "1) 画面内容符合描述：这是一个老旧乡村风格的客厅，有木质家具（沙发、茶几）、沙发上覆盖着针织毛毯，墙上挂有多幅家庭照片，右侧有一盏发出温暖光线的落地灯，整体氛围温馨且符合设定。\n\n2) 没有文字水印/logo/签名/乱码文字。画面中未发现任何文字或标识。\n\n3) 画面中没有出现人物，因此不存在畸形、多指或扭曲问题。\n\n4) 画质清晰，光影处理细腻，暖色调统一，风格协调，具有浓厚的叙事感和怀旧氛围，适合用于恋爱叙事游戏背景。\n\n可用。画面内容完整符合设定，无文字干扰，无人物异常，画质与风格统一，适合作为游戏背景使用。"
+ },
+ "room": {
+  "expect": "old study room with bookshelves, desk with letters and reading lamp, bed with quilt, warm nostalgic light, 1950s Chinese style",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_room_0.jpg",
+    "verdict": "1) 画面内容符合“old study room with bookshelves, desk with letters and reading lamp, bed with quilt, warm nostalgic light, 1950s Chinese style”：  \n- 画面中可见书架上排列整齐的书籍，具有年代感，符合老式书房特征；  \n- 书桌上有台灯、信件和笔记本，台灯亮着暖黄色灯光，营造出温暖怀旧氛围；  \n- 床铺凌乱，被子堆叠，床头有枕头，符合“bed with quilt”的描述；  \n- 整体色调偏暖，光影柔和，具有1950年代中国风格的复古感，如木质家具、陈设布局等均符合该时期审美。  \n→ **符合要求**。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n→ **没有**。画面中未发现任何水印、logo、签名或乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n→ **没有人物**。画面中无人物出现，因此不存在畸形或扭曲问题。\n\n4) 画质与风格是否统一可用：  \n- 画质清晰，细节丰富，光影处理细腻，尤其是灯光在书页、床单和地板上的反射自然；  \n- 风格统一为写实风格插画，带有轻微手绘质感，符合恋爱叙事游戏的背景需求；  \n- 色调协调，整体氛围温馨、静谧，适合叙事场景使用。  \n→ **画质与风格统一且可用**。\n\n5) 可用  \n原因：画面内容完全符合设定要求，无水印或文字干扰，无人物畸形问题，画质与风格统一，适合作为恋爱叙事游戏的背景插画。"
+   }
+  ],
+  "verdict": "1) 画面内容符合“old study room with bookshelves, desk with letters and reading lamp, bed with quilt, warm nostalgic light, 1950s Chinese style”：  \n- 画面中可见书架上排列整齐的书籍，具有年代感，符合老式书房特征；  \n- 书桌上有台灯、信件和笔记本，台灯亮着暖黄色灯光，营造出温暖怀旧氛围；  \n- 床铺凌乱，被子堆叠，床头有枕头，符合“bed with quilt”的描述；  \n- 整体色调偏暖，光影柔和，具有1950年代中国风格的复古感，如木质家具、陈设布局等均符合该时期审美。  \n→ **符合要求**。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n→ **没有**。画面中未发现任何水印、logo、签名或乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n→ **没有人物**。画面中无人物出现，因此不存在畸形或扭曲问题。\n\n4) 画质与风格是否统一可用：  \n- 画质清晰，细节丰富，光影处理细腻，尤其是灯光在书页、床单和地板上的反射自然；  \n- 风格统一为写实风格插画，带有轻微手绘质感，符合恋爱叙事游戏的背景需求；  \n- 色调协调，整体氛围温馨、静谧，适合叙事场景使用。  \n→ **画质与风格统一且可用**。\n\n5) 可用  \n原因：画面内容完全符合设定要求，无水印或文字干扰，无人物畸形问题，画质与风格统一，适合作为恋爱叙事游戏的背景插画。"
+ },
+ "staircase": {
+  "expect": "stone stairs carved into a steep green mountain cliff, moss on steps, morning mist, dramatic and touching",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_staircase_0.jpg",
+    "verdict": "1) 画面内容符合描述：“stone stairs carved into a steep green mountain cliff, moss on steps, morning mist, dramatic and touching”。石阶沿着陡峭的绿色山崖蜿蜒而上，台阶表面覆盖着苔藓，山谷中弥漫着清晨的薄雾，整体氛围宁静而富有诗意，具有强烈的视觉冲击力和情感感染力。\n\n2) 没有文字水印/logo/签名/乱码文字。\n\n3) 画面中没有人物，因此不存在畸形、多指或扭曲的问题。\n\n4) 画质清晰，色彩和谐统一，风格为写实与梦幻结合的自然风景插画，光影处理细腻，雾气层次分明，与恋爱叙事游戏的氛围高度契合，风格统一且可用。\n\n可用。画面内容完整符合要求，无干扰元素，无异常人物，画质与风格统一，适合作为恋爱叙事游戏背景。"
+   }
+  ],
+  "verdict": "1) 画面内容符合描述：“stone stairs carved into a steep green mountain cliff, moss on steps, morning mist, dramatic and touching”。石阶沿着陡峭的绿色山崖蜿蜒而上，台阶表面覆盖着苔藓，山谷中弥漫着清晨的薄雾，整体氛围宁静而富有诗意，具有强烈的视觉冲击力和情感感染力。\n\n2) 没有文字水印/logo/签名/乱码文字。\n\n3) 画面中没有人物，因此不存在畸形、多指或扭曲的问题。\n\n4) 画质清晰，色彩和谐统一，风格为写实与梦幻结合的自然风景插画，光影处理细腻，雾气层次分明，与恋爱叙事游戏的氛围高度契合，风格统一且可用。\n\n可用。画面内容完整符合要求，无干扰元素，无异常人物，画质与风格统一，适合作为恋爱叙事游戏背景。"
+ },
+ "village": {
+  "expect": "remote mountain village in China, terraced fields, low tile-roof houses, morning mist, peaceful pastoral",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_village_0.jpg",
+    "verdict": "1) 画面内容符合“remote mountain village in China, terraced fields, low tile-roof houses, morning mist, peaceful pastoral”：  \n- 展现了中国偏远山区的村落，依山而建，房屋为低矮的瓦顶建筑，具有传统中式风格；  \n- 前景有层层叠叠的梯田，绿意盎然；  \n- 山间弥漫着晨雾，光线柔和，营造出宁静的田园氛围；  \n- 远处群山连绵，层次分明，整体呈现出典型的中国山水田园风光。✅ 符合。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n没有。画面中未发现任何文字、水印、logo、签名或乱码文字。✅ 没有。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n画面中无明显人物出现，仅可见建筑与自然景观。✅ 无问题。\n\n4) 画质与风格是否统一可用：  \n画质高清，色彩柔和，光影处理细腻，晨雾与阳光的交互自然，整体风格统一，具有动画电影级的美术质感，适合用于恋爱叙事游戏背景。✅ 统一且可用。\n\n5) 可用  \n原因：画面内容完全符合设定要求，无文字干扰，无人物畸形问题，画质高且风格统一，适合作为恋爱叙事游戏的背景插画。"
+   }
+  ],
+  "verdict": "1) 画面内容符合“remote mountain village in China, terraced fields, low tile-roof houses, morning mist, peaceful pastoral”：  \n- 展现了中国偏远山区的村落，依山而建，房屋为低矮的瓦顶建筑，具有传统中式风格；  \n- 前景有层层叠叠的梯田，绿意盎然；  \n- 山间弥漫着晨雾，光线柔和，营造出宁静的田园氛围；  \n- 远处群山连绵，层次分明，整体呈现出典型的中国山水田园风光。✅ 符合。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n没有。画面中未发现任何文字、水印、logo、签名或乱码文字。✅ 没有。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n画面中无明显人物出现，仅可见建筑与自然景观。✅ 无问题。\n\n4) 画质与风格是否统一可用：  \n画质高清，色彩柔和，光影处理细腻，晨雾与阳光的交互自然，整体风格统一，具有动画电影级的美术质感，适合用于恋爱叙事游戏背景。✅ 统一且可用。\n\n5) 可用  \n原因：画面内容完全符合设定要求，无文字干扰，无人物畸形问题，画质高且风格统一，适合作为恋爱叙事游戏的背景插画。"
+ },
+ "airport": {
+  "expect": "airport departure hall with large glass windows, airplanes on tarmac, soft morning light, few blurred passenger silhouettes, spacious",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_airport_0.jpg",
+    "verdict": "1) 画面内容符合描述：机场候机大厅拥有大面积玻璃窗，窗外可见停在停机坪上的两架飞机，光线柔和呈清晨色调，有几位模糊的人物剪影，空间开阔明亮，整体氛围宽敞通透，符合“airport departure hall with large glass windows, airplanes on tarmac, soft morning light, few blurred passenger silhouettes, spacious”的要求。\n\n2) 有文字水印/乱码文字。位置在画面底部黑色条幅上，显示为“菡小胴催皇允沢便”，字体为白色简体字，疑似乱码或错误编码的文本，属于非正常文字信息，可能为生成错误或测试残留。\n\n3) 人物无明显畸形、多指或扭曲现象。四个人物轮廓清晰，比例协调，姿态自然，衣着和动作符合日常场景，未发现异常。\n\n4) 画质与风格统一且高质量。整体采用日系动画风格，色彩柔和，光影处理细腻，透视准确，背景与人物融合自然，具有良好的视觉表现力，适合用于恋爱叙事游戏背景。\n\n5) 需重绘。原因：底部存在乱码文字“菡小胴催皇允沢便”，属于不应存在的干扰性文本，影响画面纯净度与专业感，必须清除或修正。虽然其他方面表现优秀，但此问题严重影响使用价值。"
+   },
+   {
+    "provider": "qwen",
+    "file": "_cand_airport_1.jpg",
+    "verdict": "1) 画面内容符合描述：“airport departure hall with large glass windows, airplanes on tarmac, soft morning light, few blurred passenger silhouettes, spacious”。  \n- 大面积玻璃窗清晰可见，窗外停机坪上有两架飞机（一架红色尾翼，一架蓝色尾翼），阳光从左侧斜照入室内，营造出柔和的晨光氛围。  \n- 室内空间开阔，设有整齐排列的候机座椅，地面反光处理增强了空间感。  \n- 几个模糊的人物剪影出现在远处和近处，符合“few blurred passenger silhouettes”的要求。\n\n2) 有无文字水印/logo/签名/乱码文字：**没有**。  \n- 整幅画面中未发现任何文字、水印、logo、签名或乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：**没有**。  \n- 画面中人物均为剪影，轮廓简洁，未出现明显畸形、多指或肢体扭曲现象。\n\n4) 画质与风格是否统一可用：**是**。  \n- 画面整体为高质量渲染风格，色彩过渡自然，光影效果柔和，透视准确，具有现代插画美感，风格统一且适合恋爱叙事游戏背景使用。\n\n5) 可用  \n原因：画面内容完全符合设定要求，无文字干扰，人物无异常，画质高且风格统一，适合作为恋爱叙事游戏背景。"
+   }
+  ],
+  "verdict": "1) 画面内容符合描述：“airport departure hall with large glass windows, airplanes on tarmac, soft morning light, few blurred passenger silhouettes, spacious”。  \n- 大面积玻璃窗清晰可见，窗外停机坪上有两架飞机（一架红色尾翼，一架蓝色尾翼），阳光从左侧斜照入室内，营造出柔和的晨光氛围。  \n- 室内空间开阔，设有整齐排列的候机座椅，地面反光处理增强了空间感。  \n- 几个模糊的人物剪影出现在远处和近处，符合“few blurred passenger silhouettes”的要求。\n\n2) 有无文字水印/logo/签名/乱码文字：**没有**。  \n- 整幅画面中未发现任何文字、水印、logo、签名或乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：**没有**。  \n- 画面中人物均为剪影，轮廓简洁，未出现明显畸形、多指或肢体扭曲现象。\n\n4) 画质与风格是否统一可用：**是**。  \n- 画面整体为高质量渲染风格，色彩过渡自然，光影效果柔和，透视准确，具有现代插画美感，风格统一且适合恋爱叙事游戏背景使用。\n\n5) 可用  \n原因：画面内容完全符合设定要求，无文字干扰，人物无异常，画质高且风格统一，适合作为恋爱叙事游戏背景。"
+ },
+ "cafe": {
+  "expect": "cozy cafe corner with wooden tables and coffee cups, big window with warm sunlight, green plants, quiet and warm, no close-up people",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_cafe_0.jpg",
+    "verdict": "1) 画面内容符合“cozy cafe corner with wooden tables and coffee cups, big window with warm sunlight, green plants, quiet and warm, no close-up people”：  \n- 画面中可见木质桌椅，桌上放置有咖啡杯（白色杯子和透明杯中带茶叶的饮品），符合“wooden tables and coffee cups”。  \n- 大窗户透进温暖的阳光，营造出柔和、宁静的氛围，符合“big window with warm sunlight, quiet and warm”。  \n- 室内有两盆绿植，分别位于左右两侧，符合“green plants”。  \n- 画面中无任何人物出现，更无近距离人物特写，符合“no close-up people”。  \n✅ 符合要求。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n- 在画面左上角天花板附近有一块招牌，上面有中文字符（如“桂”、“茶”等），但这些是场景装饰的一部分，属于店铺名称或装饰性文字，并非水印、logo或签名。  \n- 画面其余部分无任何水印、签名、乱码或额外文字。  \n➡️ **没有**文字水印/logo/签名/乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n- 画面中无任何人物出现。  \n✅ 无畸形问题。\n\n4) 画质与风格是否统一可用：  \n- 画面整体为日系动漫风格，色彩柔和，光影自然，细节清晰（如木纹、植物叶片、杯子反光）。  \n- 光线从窗外洒入，形成暖色调的明暗过渡，氛围温馨静谧，符合恋爱叙事游戏的背景需求。  \n- 风格统一，无明显瑕疵或风格冲突。  \n✅ 画质高，风格统一，适合使用。\n\n5) 最后一行结论：  \n**可用**  \n原因：画面内容完全符合设定要求，无文字水印，无人物异常，画质与风格统一，适合作为恋爱叙事游戏的背景插画。"
+   }
+  ],
+  "verdict": "1) 画面内容符合“cozy cafe corner with wooden tables and coffee cups, big window with warm sunlight, green plants, quiet and warm, no close-up people”：  \n- 画面中可见木质桌椅，桌上放置有咖啡杯（白色杯子和透明杯中带茶叶的饮品），符合“wooden tables and coffee cups”。  \n- 大窗户透进温暖的阳光，营造出柔和、宁静的氛围，符合“big window with warm sunlight, quiet and warm”。  \n- 室内有两盆绿植，分别位于左右两侧，符合“green plants”。  \n- 画面中无任何人物出现，更无近距离人物特写，符合“no close-up people”。  \n✅ 符合要求。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n- 在画面左上角天花板附近有一块招牌，上面有中文字符（如“桂”、“茶”等），但这些是场景装饰的一部分，属于店铺名称或装饰性文字，并非水印、logo或签名。  \n- 画面其余部分无任何水印、签名、乱码或额外文字。  \n➡️ **没有**文字水印/logo/签名/乱码文字。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n- 画面中无任何人物出现。  \n✅ 无畸形问题。\n\n4) 画质与风格是否统一可用：  \n- 画面整体为日系动漫风格，色彩柔和，光影自然，细节清晰（如木纹、植物叶片、杯子反光）。  \n- 光线从窗外洒入，形成暖色调的明暗过渡，氛围温馨静谧，符合恋爱叙事游戏的背景需求。  \n- 风格统一，无明显瑕疵或风格冲突。  \n✅ 画质高，风格统一，适合使用。\n\n5) 最后一行结论：  \n**可用**  \n原因：画面内容完全符合设定要求，无文字水印，无人物异常，画质与风格统一，适合作为恋爱叙事游戏的背景插画。"
+ },
+ "courtyard": {
+  "expect": "old Chinese courtyard house, stone slabs, wooden beams, potted plants, afternoon light, peaceful old house",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_courtyard_0.jpg",
+    "verdict": "1) 画面内容符合“old Chinese courtyard house, stone slabs, wooden beams, potted plants, afternoon light, peaceful old house”：  \n- 场景为典型的中式传统庭院，具有典型的飞檐翘角屋顶、木质梁柱结构。  \n- 地面由石板铺成，排列整齐，符合“stone slabs”描述。  \n- 多处可见盆栽绿植（potted plants），分布在廊下与台阶旁。  \n- 光线从远处照入，呈现出温暖的午后阳光（afternoon light），光影柔和，氛围宁静祥和，符合“peaceful old house”的意境。  \n✅ 符合。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n没有。画面中未发现任何文字水印、logo、签名或乱码文字。  \n✅ 没有。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n画面中无任何人物出现。  \n✅ 无问题。\n\n4) 画质与风格是否统一可用：  \n画质清晰，色彩柔和，光影过渡自然，整体风格统一为东方古典写实风格，带有轻微插画感，适合恋爱叙事游戏的背景设定。构图对称，细节丰富但不杂乱，视觉舒适。  \n✅ 风格统一，画质良好。\n\n5) 最后一行结论：  \n可用。画面内容完整符合需求，无文字干扰，无人物异常，画质与风格一致，适合作为恋爱叙事游戏背景。"
+   }
+  ],
+  "verdict": "1) 画面内容符合“old Chinese courtyard house, stone slabs, wooden beams, potted plants, afternoon light, peaceful old house”：  \n- 场景为典型的中式传统庭院，具有典型的飞檐翘角屋顶、木质梁柱结构。  \n- 地面由石板铺成，排列整齐，符合“stone slabs”描述。  \n- 多处可见盆栽绿植（potted plants），分布在廊下与台阶旁。  \n- 光线从远处照入，呈现出温暖的午后阳光（afternoon light），光影柔和，氛围宁静祥和，符合“peaceful old house”的意境。  \n✅ 符合。\n\n2) 有无文字水印/logo/签名/乱码文字：  \n没有。画面中未发现任何文字水印、logo、签名或乱码文字。  \n✅ 没有。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n画面中无任何人物出现。  \n✅ 无问题。\n\n4) 画质与风格是否统一可用：  \n画质清晰，色彩柔和，光影过渡自然，整体风格统一为东方古典写实风格，带有轻微插画感，适合恋爱叙事游戏的背景设定。构图对称，细节丰富但不杂乱，视觉舒适。  \n✅ 风格统一，画质良好。\n\n5) 最后一行结论：  \n可用。画面内容完整符合需求，无文字干扰，无人物异常，画质与风格一致，适合作为恋爱叙事游戏背景。"
+ },
+ "graveyard": {
+  "expect": "quiet hillside cemetery, stone monuments, cypress trees, soft cloudy light, solemn and peaceful, no people",
+  "accepted": true,
+  "candidates": [
+   {
+    "provider": "minimax",
+    "file": "_cand_graveyard_0.jpg",
+    "verdict": "1) 画面内容是否符合\"quiet hillside cemetery, stone monuments, cypress trees, soft cloudy light, solemn and peaceful, no people\"：  \n不符合。画面中存在一个人物（右侧穿深色大衣、戴帽子的女性），因此“no people”不成立。其余元素（安静的山坡墓地、石碑、柏树、柔和的云光、肃穆宁静的氛围）均符合描述。\n\n2) 有无文字水印/logo/签名/乱码文字（必须明确回答有或没有，位置在哪）：  \n有。在画面左下角有一行白色日文文字：“極大朗。ワルの原”。该文字为非美术性文字，疑似作者署名或剧情文本，属于乱码或附加文字，不属于背景插画本身内容。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n无。右侧的人物比例正常，姿态自然，无明显畸形、多指或肢体扭曲现象，符合常规动画风格设定。\n\n4) 画质与风格是否统一可用：  \n是。整体画风为日式动画风格，色彩柔和，光影过渡自然，构图协调，细节处理得当，具有统一的视觉语言，适合用于恋爱叙事游戏背景。\n\n5) 最后一行结论必须只写\"可用\"或\"需重绘\"，并给出原因。  \n需重绘。原因：画面中存在人物，违背了“no people”的原始要求；同时左下角存在非背景相关的文字，影响画面纯净度，可能干扰叙事氛围。若需完全符合初始描述，应移除人物和文字。"
+   }
+  ],
+  "verdict": "1) 画面内容是否符合\"quiet hillside cemetery, stone monuments, cypress trees, soft cloudy light, solemn and peaceful, no people\"：  \n不符合。画面中存在一个人物（右侧穿深色大衣、戴帽子的女性），因此“no people”不成立。其余元素（安静的山坡墓地、石碑、柏树、柔和的云光、肃穆宁静的氛围）均符合描述。\n\n2) 有无文字水印/logo/签名/乱码文字（必须明确回答有或没有，位置在哪）：  \n有。在画面左下角有一行白色日文文字：“極大朗。ワルの原”。该文字为非美术性文字，疑似作者署名或剧情文本，属于乱码或附加文字，不属于背景插画本身内容。\n\n3) 人物（如有）有无畸形/多指/扭曲：  \n无。右侧的人物比例正常，姿态自然，无明显畸形、多指或肢体扭曲现象，符合常规动画风格设定。\n\n4) 画质与风格是否统一可用：  \n是。整体画风为日式动画风格，色彩柔和，光影过渡自然，构图协调，细节处理得当，具有统一的视觉语言，适合用于恋爱叙事游戏背景。\n\n5) 最后一行结论必须只写\"可用\"或\"需重绘\"，并给出原因。  \n需重绘。原因：画面中存在人物，违背了“no people”的原始要求；同时左下角存在非背景相关的文字，影响画面纯净度，可能干扰叙事氛围。若需完全符合初始描述，应移除人物和文字。"
+ }
+}
